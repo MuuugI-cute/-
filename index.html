@@ -11,7 +11,7 @@
 button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:manipulation}button:disabled{cursor:default;opacity:.47}button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.25}p{overflow-wrap:anywhere}
 .shell{max-width:540px;margin:auto;min-height:100dvh;background:var(--bg);box-shadow:0 0 80px #0009;border-inline:1px solid #81704c36;padding-bottom:max(20px,env(safe-area-inset-bottom))}
 .masthead,.mast-actions,.brand,.purse,.between,.flexline,.section-head{display:flex;align-items:center}.masthead{padding:10px 15px;min-height:61px;justify-content:space-between;border-bottom:1px solid #28281f;background:#171810}.brand{gap:8px;font-family:var(--serif);letter-spacing:.11em;font-size:1.13rem}.sigil{color:var(--gold);width:31px;height:31px;display:grid;place-items:center;background:#322919;border:1px solid #7b5f37;clip-path:polygon(18% 0,82% 0,100% 18%,100% 82%,82% 100%,18% 100%,0 82%,0 18%);font-size:1.27rem}.mast-actions,.purse{gap:8px}.purse{font-size:.84rem;color:var(--muted);white-space:nowrap}.purse b{color:var(--gold);font-variant-numeric:tabular-nums;font-size:.98rem}.coin{display:inline-block;width:11px;height:11px;background:#bc8a49;border:2px solid #e6ba72;box-shadow:1px 1px 0 #755333;transform:rotate(45deg);margin-right:2px}.iconbtn{background:#202119;border:1px solid var(--line);min-width:37px;min-height:37px;color:var(--gold)}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);background:#14150f;border-bottom:1px solid var(--line)}.tabs button{border:0;border-bottom:2px solid transparent;background:none;min-height:46px;color:#b0a68d;font-size:.88rem;font-weight:550}.tabs span{margin-right:4px}.tabs button[aria-current]{color:var(--gold);background:linear-gradient(0deg,#c2893522,transparent);border-bottom-color:#ce9d5f}.tabs button:hover,.textbtn:hover{color:var(--gold)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#14150f;border-bottom:1px solid var(--line)}.tabs button{border:0;border-bottom:2px solid transparent;background:none;min-height:46px;color:#b0a68d;font-size:.85rem;font-weight:550;padding:0 3px;white-space:nowrap}.tabs span{margin-right:2px}.tabs button[aria-current]{color:var(--gold);background:linear-gradient(0deg,#c2893522,transparent);border-bottom-color:#ce9d5f}.tabs button:hover,.textbtn:hover{color:var(--gold)}
 .pad{padding:16px}.stack{display:grid;gap:12px}.section-head,.between{justify-content:space-between;gap:10px}.section-head{margin-bottom:10px}.section-head h2{font-size:1.2rem;color:#eee2c7}.flexline{gap:8px;flex-wrap:wrap}.muted{color:var(--muted)}.small{font-size:.85rem}.extra{font-size:.76rem}.gold{color:var(--gold)}.bad{color:#ef9d85}.good{color:var(--green)}.blue{color:var(--blue)}
 .panel{background:var(--panel);border:1px solid var(--line);padding:12px;box-shadow:inset 0 1px #94805515}.panel h3{font-size:1rem}.btn{border:1px solid #756044;padding:8px 12px;min-height:42px;background:linear-gradient(#302b1e,#262317);color:#e5c18c;font-weight:650}.btn:hover:not(:disabled){background:#413522}.btn.primary{color:#20180e;border-color:#dfbb80;background:linear-gradient(#e3b978,#ca9459);box-shadow:inset 0 1px #ffdb9d;font-weight:750}.btn.primary:hover:not(:disabled){background:#e6bc83}.btn.block{width:100%;min-height:47px}.btn.quiet{background:#22231b;border-color:var(--line);color:var(--ink)}.btn.warn{background:#2c1f1a;border-color:#683b32;color:#efad9b}.textbtn{padding:5px 8px;border:0;background:transparent;color:var(--muted);min-height:33px}.selected{border-color:#bf995e!important;background:#302819!important;color:#f3d3a1!important}.pill{display:inline-block;border:1px solid #504533;background:#242118;padding:1px 7px;color:#d4bc91;font-size:.8rem;white-space:nowrap}.kv{font-variant-numeric:tabular-nums;white-space:nowrap}
 .hero,.scene{position:relative;isolation:isolate;overflow:hidden;background-color:#1b211a;background-image:var(--art);background-size:cover;background-position:center 52%;image-rendering:pixelated}.hero::after,.scene::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(0deg,#100f0bf7 1%,#14150e9e 26%,transparent 71%),linear-gradient(90deg,#17150e4d,transparent 80%)}.hero{height:clamp(206px,29vh,292px);border-bottom:1px solid #624e35;display:flex;align-items:flex-end;padding:18px 20px}.hero h1{font-size:clamp(2.1rem,8vw,3.05rem);letter-spacing:.08em;color:#f1d29b;text-shadow:2px 3px #060704;margin-bottom:5px}.hero p{color:#ddd1b5;text-shadow:1px 2px #141108;font-size:.88rem}.hero .cap{display:block;color:#f2bd77;font-size:.76rem;letter-spacing:.15em;margin-bottom:4px}.screen-title{padding:18px 16px 0}.screen-title h1{font-size:1.75rem;margin-bottom:6px;color:#ecce9a}.screen-title p{font-size:.86rem}
@@ -20,7 +20,8 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
 .routeheader{padding:12px 16px 10px;background:#161712;border-bottom:1px solid #393326}.floorline{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:8px}.floorline span{font-size:.72rem;text-align:center;background:#23241b;color:#a39c87;border:1px solid #383428;padding:2px 0}.floorline .done{color:#c9b88f;background:#33301f}.floorline .here{color:#19150e;background:#dfb374;border-color:#dfb374;font-weight:bold}.floorline .bossfloor:not(.here){color:#eb9b82;border-color:#6d493b}.route-card{position:relative;min-height:90px;padding:11px;display:grid;gap:3px;align-content:center}.route-card .glyph{color:#e2b171;font-size:.83rem}.route-card b{font-family:var(--serif);font-size:1.05rem}.route-card.boss-choice{background:#33221a;border-color:#94604a}.route-caption{margin-bottom:8px}.rules{color:var(--muted);font-size:.83rem;line-height:1.58}.rules strong{color:var(--ink)}
 .fight-hud{padding:9px 13px 10px;display:grid;gap:5px;background:#191a15}.meter-row{display:grid;grid-template-columns:37px 1fr 67px;align-items:center;gap:7px;font-size:.76rem;color:#e9d7bb}.meter-row output{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.meter.red{border-color:#713e37}.meter.red span{background:linear-gradient(0deg,#8d3c38,#db6756)}.meter.bluebar{border-color:#3a5180}.meter.bluebar span{background:linear-gradient(0deg,#354c86,#7e9ddd)}.meter.enemy{border-color:#673c35}.meter.enemy span{background:linear-gradient(0deg,#64352b,#bd7855)}.scene{height:clamp(195px,35vh,326px);border-block:1px solid #5c4930;background-position:center 61%}.scene::after{background:linear-gradient(#13191166,transparent 30%,#1a180f10 50%,#100d08c7 100%)}.scene canvas{position:absolute;width:100%;height:100%;image-rendering:pixelated;inset:0;object-fit:contain}.enemy-head{position:absolute;z-index:1;left:14px;right:14px;top:11px;text-shadow:1px 2px #0c0d0a}.enemy-head b{font-family:var(--serif);font-size:1.08rem}.enemy-head output{color:#ead4b7;font-size:.76rem}.battle-status{position:absolute;z-index:1;bottom:8px;left:10px;right:10px;color:#f2d9a8;text-align:center;text-shadow:1px 2px #000;font-size:.83rem;font-weight:650;min-height:1.4rem}.fight-keys{padding:10px 12px 9px;background:#171811}.skill{display:grid;gap:2px;place-items:center;align-content:center;min-height:70px;background:#272417;border:1px solid #735a37;padding:4px 2px;color:#f2ca88}.skill:nth-child(2){color:#eece98;border-color:#705e3f;background:#2c281d}.skill:nth-child(3){color:#b9ccf7;border-color:#485f83;background:#212938}.skill:hover:not(:disabled){filter:brightness(1.25)}.skill strong{font-size:.99rem}.skill small{font-size:.72rem;line-height:1.35;color:var(--muted)}.log{min-height:46px;padding:7px 13px;color:var(--muted);font-size:.78rem;background:#141511}.pause-card{position:absolute;inset:0;display:grid;place-items:center;background:#10120cbe;z-index:2}.pause-card[hidden]{display:none}.pause-card .panel{text-align:center;padding:18px;min-width:170px}.pause-card .btn{margin-top:10px}
 .booklist{display:grid;gap:6px}.bookrow{display:grid;grid-template-columns:40px 1fr auto;gap:8px;align-items:center;padding:6px 8px;border:1px solid #343225;background:#1b1c15}.bookrow img{width:40px;height:40px;image-rendering:pixelated}.bookrow b{font-size:.9rem}.bookrow p{color:var(--muted);font-size:.76rem}.save-note{padding:0 16px;color:#e5af8a;font-size:.83rem}.save-note:empty{display:none}
-.loadout summary{cursor:pointer;touch-action:manipulation;color:var(--gold)}.loadout summary span{margin-left:5px}.loadout[open] summary{margin-bottom:10px}.casting-item{display:grid;gap:4px}.casting-item select{width:100%;min-height:40px;border:1px solid #61513a;border-radius:2px;background:#242319;color:var(--ink);padding:5px 8px;font:inherit}.casting-item select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.loadout summary{cursor:pointer;touch-action:manipulation;color:var(--gold)}.loadout summary span{margin-left:5px}.loadout[open] summary{margin-bottom:10px}.casting-item{display:grid;gap:4px;min-width:0}.casting-item select{width:100%;min-width:0;min-height:40px;border:1px solid #61513a;border-radius:2px;background:#242319;color:var(--ink);padding:5px 8px;font:inherit}.casting-item select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.gear-profile{border-left:2px solid #66503a;background:#181812;padding:7px 9px;display:grid;gap:2px}.gear-profile .gold{margin-top:3px}.heat-panel,.heat-locked{border-color:#63422f;background:#211a14}.heat-panel summary,.heat-label{color:#e19c72}.heat-label{margin-top:6px}.heat-rule{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-top:1px solid #4e392b;padding-top:8px}.heat-rule b{font-size:.88rem;color:#ebc3a1}.heat-rule strong{min-width:23px;text-align:center;font-size:.8rem}.ally-card{display:grid;gap:7px}.ally-card.ally-active{border-color:#99754b;background:#25221a}.ally-head{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center}.ally-head h2{font-size:1.15rem}.ally-head img{image-rendering:pixelated;border:1px solid #514635;background:#141611}.ally-card .two button{font-size:.85rem;padding-inline:5px}
 [data-zone=well]{--art:var(--art-well);--zone-border:#465e65;--zone-light:#bbd8de}[data-zone=moor]{--art:var(--art-moor);--zone-border:#7d4934;--zone-light:#f4b088}[data-zone=choir]{--art:var(--art-choir);--zone-border:#816d41;--zone-light:#f2d599}.scene[data-zone]{border-color:var(--zone-border,#624e35)}.zone-banner{display:flex;align-items:flex-end;min-height:106px;padding:9px 16px;isolation:isolate;position:relative;background:#202118 var(--art) center 43%/cover;border-bottom:1px solid var(--zone-border,#624e35);image-rendering:pixelated}.zone-banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0a0a08e6,transparent 66%)}.zone-banner h2{font-size:1.24rem;letter-spacing:.09em;color:var(--zone-light,#eec990);text-shadow:1px 2px #0c100e}
 @media(max-width:380px){.pad{padding:12px}.brand{letter-spacing:.06em}.masthead{padding-inline:11px}.hero{height:clamp(185px,27vh,242px)}.weapon b{font-size:.78rem}.attribute{padding-inline:4px}.attr-controls{gap:3px}.step{min-width:27px}.route-card{padding-inline:7px}.route-card b{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
@@ -34,8 +35,9 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     </header>
     <nav class="tabs" aria-label="主菜单">
       <button type="button" data-action="tab" data-key="tower" aria-current="page"><span aria-hidden="true">▥</span> 爬塔</button>
-      <button type="button" data-action="tab" data-key="forge"><span aria-hidden="true">✧</span> 铁匠铺</button>
-      <button type="button" data-action="tab" data-key="book"><span aria-hidden="true">▤</span> 敌人图鉴</button>
+      <button type="button" data-action="tab" data-key="forge"><span aria-hidden="true">✧</span> 武器强化</button>
+      <button type="button" data-action="tab" data-key="allies"><span aria-hidden="true">♟</span> 随从</button>
+      <button type="button" data-action="tab" data-key="book"><span aria-hidden="true">▤</span> 首领图鉴</button>
     </nav>
     <main id="view"></main>
     <div id="save-note" class="save-note" role="status"></div>
@@ -103,6 +105,135 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   { id: 'd42', group: 'dlc', name: '雨蚀王座', tier: 2, form: 'hulk', color: '#b7a27c', pattern: 'cleave', trait: '王座倾身时准备强力重击' },
 ];
 
+  const Arsenal = {
+  weapons: [
+    {
+      id: 'blade', name: '长剑', family: '轻型', shape: 'blade', art: '架势突刺', kind: 'stance',
+      req: { str: 10, dex: 10 }, scaling: { str: .30, dex: .68 },
+      base: 13, interval: 1.02, power: 2.16, weight: 7, cost: 9, cd: 3.4, color: '#8eaba2',
+      desc: '敌人蓄势或架盾时，突刺会穿盾并造成额外伤害。',
+    },
+    {
+      id: 'dagger', name: '匕首', family: '轻型', shape: 'dagger', art: '快速突刺', kind: 'quick',
+      req: { str: 5, dex: 9 }, scaling: { str: .12, dex: .53 },
+      base: 9, interval: .79, power: 1.62, weight: 2, cost: 5, cd: 2.8, color: '#c0b3a2',
+      desc: '专注值消耗较低，施放后提前下一次普通攻击。',
+    },
+    {
+      id: 'curved', name: '弯刀', family: '轻型', shape: 'blade', art: '旋身双斩', kind: 'sweep',
+      req: { str: 9, dex: 13 }, scaling: { str: .15, dex: .74 },
+      base: 11, interval: .91, power: 2.06, weight: 6, cost: 10, cd: 3.6, color: '#c4ab86',
+      desc: '转腕接连斩击两次，依靠灵巧提高伤害。',
+    },
+    {
+      id: 'katana', name: '打刀', family: '轻型', shape: 'katana', art: '拔刀斩', kind: 'bleed',
+      req: { str: 11, dex: 15 }, scaling: { str: .20, dex: .75 },
+      base: 12, interval: .95, power: 2.04, weight: 8, cost: 10, cd: 3.9, color: '#aebcbd',
+      desc: '普攻累积出血，战技可更快触发出血伤害。',
+    },
+    {
+      id: 'hammer', name: '战锤', family: '重型', shape: 'hammer', art: '跃身重砸', kind: 'stagger',
+      req: { str: 14, dex: 8 }, scaling: { str: .87, dex: .12 },
+      base: 15, interval: 1.28, power: 2.36, weight: 14, cost: 9, cd: 3.4, color: '#ad8872',
+      desc: '重砸可以破盾，并打断敌人正在蓄势的招式。',
+    },
+    {
+      id: 'greatblade', name: '双手巨剑', family: '重型', shape: 'greatblade', art: '回旋双斩', kind: 'sweep',
+      req: { str: 16, dex: 10 }, scaling: { str: 1.02, dex: .20 },
+      base: 19, interval: 1.42, power: 2.84, weight: 18, cost: 13, cd: 4.6, color: '#b3b6bf',
+      desc: '从两侧挥出重斩，力量越高，单刀伤害越高。',
+    },
+    {
+      id: 'axe', name: '战斧', family: '重型', shape: 'axe', art: '破盾重击', kind: 'stagger',
+      req: { str: 12, dex: 8 }, scaling: { str: .78, dex: .26 },
+      base: 15, interval: 1.17, power: 2.23, weight: 11, cost: 10, cd: 3.9, color: '#ac9b83',
+      desc: '压住敌人的武器后重撞，可破盾并打断招式。',
+    },
+    {
+      id: 'mace', name: '棘头锤', family: '重型', shape: 'hammer', art: '防御架势', kind: 'guard',
+      req: { str: 12, dex: 7 }, scaling: { str: .65, dex: .23 },
+      base: 14, interval: 1.13, power: 1.80, weight: 10, cost: 8, cd: 4.9, color: '#ab8e78',
+      desc: '撞击敌人后横过锤柄，短时间内减少所受伤害。',
+    },
+    {
+      id: 'shortspear', name: '短枪', family: '长柄', shape: 'spear', art: '直刺', kind: 'pierce',
+      req: { str: 10, dex: 10 }, scaling: { str: .37, dex: .56 },
+      base: 12, interval: 1.00, power: 1.77, weight: 8, cost: 8, cd: 3.4, color: '#b5a384',
+      desc: '瞄准盾边突刺，穿透护盾并抓住蓄势破绽。',
+    },
+    {
+      id: 'longspear', name: '长枪', family: '长柄', shape: 'spear', art: '贯穿突刺', kind: 'pierce',
+      req: { str: 12, dex: 14 }, scaling: { str: .48, dex: .68 },
+      base: 14, interval: 1.12, power: 2.16, weight: 12, cost: 11, cd: 4.0, color: '#b8c3a2',
+      desc: '长距离的重刺可穿盾，敌人蓄势时伤害更高。',
+    },
+    {
+      id: 'halberd', name: '长戟', family: '长柄', shape: 'halberd', art: '回旋横扫', kind: 'sweep',
+      req: { str: 14, dex: 12 }, scaling: { str: .67, dex: .47 },
+      base: 15, interval: 1.20, power: 2.51, weight: 14, cost: 12, cd: 4.3, color: '#aaa0b0',
+      desc: '先横扫，再以戟尾追击。力量与灵巧共同提高攻击力。',
+    },
+    {
+      id: 'longbow', name: '长弓', family: '远程与触媒', shape: 'bow', art: '贯穿射击', kind: 'pierce',
+      req: { str: 9, dex: 14 }, scaling: { str: .16, dex: .82 },
+      base: 12, interval: 1.03, power: 2.07, weight: 7, cost: 10, cd: 3.8, color: '#a7b187',
+      desc: '重箭可穿透护盾，射向正在蓄势的敌人更有效。',
+    },
+    {
+      id: 'staff', name: '法杖', family: '远程与触媒', shape: 'staff', art: '旋杖格挡', kind: 'guard',
+      req: { int: 14 }, scaling: { int: 1.05, fai: .11 },
+      base: 11, interval: .98, power: 1.95, weight: 6, cost: 9, cd: 3.4, color: '#8e9bd3',
+      desc: '旋杖打击敌人，并在短时间内减轻所受伤害。',
+    },
+    {
+      id: 'seal', name: '圣印', family: '远程与触媒', shape: 'seal', art: '圣光', kind: 'sacred',
+      req: { str: 4, fai: 10 }, scaling: { str: .10, fai: .91 },
+      base: 10, interval: .94, power: 1.79, weight: 4, cost: 9, cd: 4.7, color: '#d6af70',
+      desc: '圣光穿过敌方护盾，并回复自己少量生命。',
+    },
+    {
+      id: 'pyre', name: '咒术触媒', family: '远程与触媒', shape: 'flame', art: '火焰投掷', kind: 'fire',
+      req: { int: 13, fai: 13 }, scaling: { int: .57, fai: .59 },
+      base: 11, interval: 1.02, power: 1.88, weight: 5, cost: 11, cd: 4.6, color: '#dd8c62',
+      desc: '投出炽炭，命中后留下灼烧。由智力与信仰补正。',
+    },
+    {
+      id: 'channelstaff', name: '魔法长杖', family: '远程与触媒', shape: 'staff', art: '魔力射线', kind: 'channel',
+      req: { int: 16 }, scaling: { int: 1.12, fai: .09 },
+      base: 11, interval: 1.01, power: 1.85, weight: 8, cost: 10, cd: 4.2, color: '#9cb5ce',
+      desc: '射线穿透护盾，施放后立即返还 3 FP。',
+    },
+  ],
+  armor: [
+    { id: 'cloth', name: '布衣', req: {}, weight: 8, defense: 0, arcane: 0, color: '#876753', desc: '轻便的旧布衣，适合控制装备重量。' },
+    { id: 'leather', name: '皮甲', req: { dex: 10 }, weight: 12, defense: .05, arcane: .03, color: '#99664c', desc: '重量较轻，能削减少量物理和术法伤害。' },
+    { id: 'vestment', name: '法袍', req: { int: 12, fai: 12 }, weight: 13, defense: .03, arcane: .16, color: '#8188aa', desc: '符线偏重抵御术法，对重击的保护较弱。' },
+    { id: 'mail', name: '锁子甲', req: { str: 12 }, weight: 21, defense: .11, arcane: .07, color: '#7f9195', desc: '互扣的铁环兼顾物理与术法防护。' },
+    { id: 'plate', name: '重板甲', req: { str: 16 }, weight: 34, defense: .18, arcane: .09, color: '#a39c92', desc: '厚重的铆接钢板能抵挡较多物理伤害。' },
+  ],
+  offhands: [
+    { id: 'none', name: '空手', req: {}, weight: 0, block: 0, cut: 0, desc: '减轻装备重量，使用主手战技。' },
+    { id: 'buckler', name: '小圆盾', req: { dex: 12 }, weight: 4, block: .17, cut: .45, desc: '轻便副手，受击时有几率垫盾减伤。' },
+    { id: 'kite', name: '鸢盾', req: { str: 12 }, weight: 9, block: .24, cut: .57, desc: '覆盖上身的盾牌，兼顾重量、格挡几率和减伤。' },
+    { id: 'tower', name: '塔盾', req: { str: 16 }, weight: 16, block: .31, cut: .72, desc: '厚重大盾，格挡时能吸收大部分伤害。' },
+    {
+      id: 'shuriken', name: '手里剑匣', req: { dex: 12 }, weight: 2, block: 0, cut: 0,
+      desc: '将战技替换为投掷手里剑，命中后提前下一次普攻。',
+      tech: { name: '投掷手里剑', kind: 'quick', cost: 5, cd: 2.7, power: 1.28 },
+    },
+    {
+      id: 'foldaxe', name: '斧型忍具', req: { str: 12, dex: 10 }, weight: 6, block: 0, cut: 0,
+      desc: '将战技替换为斧击，能破盾并打断蓄势。',
+      tech: { name: '破盾斧击', kind: 'stagger', cost: 8, cd: 4.5, power: 1.86 },
+    },
+    {
+      id: 'firetube', name: '喷火筒', req: { int: 11, fai: 12 }, weight: 4, block: 0, cut: 0,
+      desc: '将战技替换为喷火，命中后留下灼烧。',
+      tech: { name: '喷火', kind: 'fire', cost: 8, cd: 4.4, power: 1.42 },
+    },
+  ],
+};
+
   const Art = (() => {
   const sprites = new Map();
   const particles = Array.from({length:18},(_,i)=>({x:(i*79+31)%268,y:(i*37)%129,s:i%5===0?2:1}));
@@ -129,7 +260,6 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       rect(dark,15,18,17,15);rect(color,17,19,13,10);rect(mid,17,24,13,8);rect(hi,18,20,8,2);rect(hi,25,21,3,9);rect(low,18,27,5,2);rect(gold,22,28,3,3);
       rect(low,12,19,7,8);rect(hi,12,19,6,2);rect(color,13,22,4,5);rect(dark,29,20,7,11);rect(mid,29,22,6,7);
       if(form==='hero'){
-        shape('#151913',[[34,29],[44,13],[47,12],[47,17],[37,33]]);shape('#b6c8c1',[[34,29],[44,13],[46,14],[38,29],[36,31]]);rect(gold,31,30,8,2);rect(dark,32,32,3,5);
         shape('#54382f',[[15,21],[19,23],[16,31],[13,36],[10,40],[8,41],[10,32],[11,20]]);rect('#9b6550',13,22,2,7);rect('#704338',11,31,2,5);rect('#704338',9,37,2,3);
         for(let i=0;i<5;i++) rect(i%2?color:hi,18+(i%2),23+i,3,1);
         rect('#303a37',19,10,8,2);rect(hi,22,11,4,1);rect('#c7a978',20,19,2,2);rect('#88724f',15,36,3,2);rect('#806e49',27,37,2,2);
@@ -189,6 +319,31 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     return sprites.get(key);
   }
   function oval(ctx,x,y,rx,ry,color){ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fill();}
+  function implement(ctx,weapon){
+    const metal=weapon.color, light=mix(metal,1.35), dark='#24221a';
+    const rect=(color,x,y,w,h)=>{ctx.fillStyle=color;ctx.fillRect(x,y,w,h);};
+    rect(dark,-2,2,4,11);rect('#92724e',-1,4,2,9);rect('#caa26f',-2,11,4,2);
+    switch(weapon.shape){
+      case 'dagger':rect(metal,-2,-9,4,13);rect(light,-1,-11,2,10);rect('#caa26f',-4,3,8,2);break;
+      case 'greatblade':rect(dark,-5,-13,10,18);rect(metal,-4,-15,8,18);rect(light,-2,-16,2,17);rect('#caa26f',-7,3,14,2);break;
+      case 'katana':rect(metal,-2,-13,3,16);rect(light,-2,-15,4,3);rect(light,-2,-11,1,12);rect('#caa26f',-4,3,7,2);break;
+      case 'hammer':case 'axe':
+        rect('#78553a',-1,-12,2,18);rect(metal,-7,-13,weapon.shape==='axe'?9:14,6);rect(light,-7,-13,weapon.shape==='axe'?8:14,2);
+        if(weapon.shape==='axe') rect(metal,-7,-7,3,3);
+        break;
+      case 'spear':case 'halberd':
+        rect('#9c7650',-1,-13,2,20);rect(metal,-2,-17,4,7);rect(light,-1,-18,2,7);
+        if(weapon.shape==='halberd'){rect(metal,-7,-14,7,4);rect(light,-6,-14,6,1);}
+        break;
+      case 'staff':rect('#9c7650',-1,-13,2,20);rect(metal,-4,-14,8,6);rect(light,-2,-16,4,4);break;
+      case 'bow':
+        rect(metal,-5,-12,7,2);rect(metal,1,-9,3,5);rect(light,3,-5,2,10);rect(metal,1,5,3,5);rect(metal,-5,9,7,2);rect('#cfbf9a',-5,-11,1,22);
+        break;
+      case 'seal':rect('#946c3a',-6,-8,12,12);rect(light,-4,-6,8,7);rect('#fff0ac',-2,-4,4,3);break;
+      case 'flame':rect('#ba5438',-5,-9,10,10);rect(metal,-4,-12,8,10);rect('#ffcc78',-2,-14,5,11);rect('#ffecaf',0,-9,2,6);break;
+      default:rect(metal,-2,-13,4,17);rect(light,-1,-15,2,15);rect('#caa26f',-5,3,10,2);
+    }
+  }
   function draw(canvas, enemy, t, fx, still, phase){
     const ctx=canvas.getContext('2d'); const w=canvas.width; const h=canvas.height;
     ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,w,h);
@@ -206,8 +361,23 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const ex=Math.round(w*.73)-Math.round((fx?.enemyMotion||0)*12);
     const bob=still?0:Math.floor(t*4)%3===0?1:0;
     oval(ctx,px,ground,23,3,'#080904b0');
-    const hero=sprite('hero',phase?.uColor||'#849386');
+    const ally=phase?.ally;
+    if(ally){
+      const allyX=px-23+Math.round((fx?.ally||0)*10);
+      oval(ctx,allyX,ground+1,17,2,'#0809048d');
+      ctx.save();ctx.globalAlpha=fx?.ally>0?1:.86;
+      ctx.drawImage(sprite(ally.form,ally.color,ally.id),allyX-22,ground-41+bob,43,43);ctx.restore();
+    }
+    const hero=sprite('hero',phase?.armor?.color||'#849386');
     ctx.drawImage(hero,px-29,ground-57-bob,59,59);
+    if(phase?.weapon){ctx.save();ctx.translate(px+15,ground-23-bob);ctx.rotate(.64+(fx?.playerMotion||0)*.25);implement(ctx,phase.weapon);ctx.restore();}
+    if(phase?.offhand?.block){
+      const width=phase.offhand.id==='tower'?13:phase.offhand.id==='kite'?10:7;
+      ctx.fillStyle='#303a39';ctx.fillRect(px-10,ground-31,width,width+3);
+      ctx.fillStyle='#758481';ctx.fillRect(px-9,ground-30,width-2,3);
+      ctx.fillStyle='#c8ad76';ctx.fillRect(px-7,ground-27,2,3);
+    }
+    if(fx?.allyShield>0) oval(ctx,px,ground-29,23,27,'#b8d0ad27');
     if(enemy){
       const size=enemy.boss?89:67;
       oval(ctx,ex,ground,size/3,4,'#080904c0');
@@ -256,13 +426,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     ctx.fillStyle='#282119';ctx.fillRect(1,1,w-2,h-2);
     ctx.strokeStyle='#81653f';ctx.strokeRect(3.5,3.5,w-7,h-7);
     ctx.translate(w/2,h/2);ctx.rotate(Math.PI/4);
-    const metal=weapon.color;
-    ctx.fillStyle='#0f100d';ctx.fillRect(-3,-14,6,27);
-    ctx.fillStyle=metal;ctx.fillRect(-2,-13,4,18);
-    ctx.fillStyle=mix(metal,1.35);ctx.fillRect(-1,-12,1,14);
-    ctx.fillStyle='#ca9d67';ctx.fillRect(-5,3,10,3);ctx.fillRect(-2,12,4,2);
-    if(weapon.id==='hammer'){ctx.fillStyle=metal;ctx.fillRect(-8,-14,16,7);ctx.fillStyle=mix(metal,1.4);ctx.fillRect(-7,-13,13,2);}
-    if(weapon.id==='staff'){ctx.fillStyle='#8494e1';ctx.fillRect(-4,-15,8,7);ctx.fillStyle='#bfd0ff';ctx.fillRect(-2,-14,3,2);}
+    implement(ctx,weapon);
     ctx.resetTransform();
   }
   return {draw,crest,portrait:(form,color,profile)=>sprite(form,color,profile).toDataURL()};
@@ -270,13 +434,27 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
 
   const Core = (() => {
   const ATTR={str:'力量',dex:'灵巧',int:'智力',fai:'信仰'};
-  const GRADES=['粗铁','精制','稀有','史诗','传说'];
+  const GRADES=['普通','精制','稀有','史诗','传说'];
   const LIMITS=[4,7,11,16];
-  const WEAPONS=[
-    {id:'blade',name:'长剑',art:'架势突刺',req:{str:10,dex:10},scaling:{str:.30,dex:.68},base:13,interval:1.02,power:2.16,color:'#8eaba2'},
-    {id:'hammer',name:'战锤',art:'跃身重砸',req:{str:14,dex:8},scaling:{str:.87,dex:.12},base:15,interval:1.28,power:2.36,color:'#ad8872'},
-    {id:'staff',name:'法杖',art:'旋杖格挡',req:{int:14},scaling:{int:1.05,fai:.11},base:11,interval:.98,power:1.95,color:'#8e9bd3'}
+  const {weapons:WEAPONS,armor:ARMOR,offhands:OFFHANDS}=Arsenal;
+  const HEAT=[
+    {id:'vigor',name:'敌军强健',max:3,score:1,desc:'敌人生命上限每级 +15%。'},
+    {id:'fury',name:'敌军猛攻',max:3,score:1,desc:'敌人伤害每级 +12%。'},
+    {id:'haste',name:'急袭',max:2,score:2,desc:'敌人蓄势与攻击间隔每级缩短 12%。'},
+    {id:'wounds',name:'伤势难愈',max:3,score:1,desc:'治疗效果每级降低 20%，影响篝火与随从。'},
+    {id:'drain',name:'专注受限',max:2,score:1,desc:'战斗中的自然专注回复每级降低 30%。'},
+    {id:'frailty',name:'体力衰弱',max:2,score:1,desc:'初始生命上限每级 −15。'}
   ];
+  const FOLLOWERS=[
+    {id:'sword',name:'流浪剑士',tier:1,floor:0,form:'knight',color:'#a58e70',interval:5,effect:'strike',role:'输出',desc:'靠接护送差事为生的雇佣剑士。隔一段时间向敌人挥斩。'},
+    {id:'pilgrim',name:'巡礼医师',tier:1,floor:2,form:'sage',color:'#b9a474',interval:7,effect:'heal',role:'治疗',desc:'沿废路照料伤者的巡礼者。受伤时定期恢复生命。'},
+    {id:'scout',name:'山门忍者',tier:2,floor:4,form:'wraith',color:'#829497',interval:6.4,effect:'interrupt',role:'打断',desc:'曾替守军出入敌阵的斥候。敌人蓄势时掷刃打断。'},
+    {id:'scholar',name:'高塔学士',tier:2,floor:5,form:'sage',color:'#92a9d0',interval:6.4,effect:'focus',role:'专注回复',desc:'破译塔内仪式的学士。缺少专注值时，定期协助回复。'},
+    {id:'guardian',name:'末代卫队长',tier:3,floor:8,form:'knight',color:'#b8a17b',interval:8,effect:'ward',role:'护盾',desc:'曾掌管末代王朝近卫。定期为你施加护盾，吸收伤害。'},
+    {id:'heir',name:'废城继承者',tier:3,floor:10,form:'knight',color:'#c88b73',interval:7,effect:'judgment',role:'首领输出',desc:'知晓开塔密约的流亡继承者。定期进攻，首领第二阶段伤害更高。'}
+  ];
+  const HEAT_MAX=HEAT.reduce((total,rule)=>total+rule.max*rule.score,0);
+  const FOLLOWER_MAX=10;
   const SKILLS=[{id:'art',label:'战技',cost:9,cd:3.4},{id:'prayer',label:'祷告',cost:12,cd:7},{id:'spell',label:'魔法',cost:15,cd:4.6}];
   const CASTING={
     prayer:[
@@ -321,14 +499,14 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   const BOONS=[
     {id:'edge',name:'残铁磨石',desc:'全程攻击伤害 +14%。',max:5},
     {id:'pulse',name:'炭心',desc:'生命上限 +16，立即恢复 24 生命。',max:4},
-    {id:'well',name:'青色泉眼',desc:'蓝条上限 +8，立即恢复 8 点。',max:4},
-    {id:'current',name:'空井回声',desc:'每秒额外恢复 0.8 蓝。',max:4},
+    {id:'well',name:'青色泉眼',desc:'专注值上限 +8，立即恢复 8 点。',max:4},
+    {id:'current',name:'空井回声',desc:'每秒额外恢复 0.8 专注值。',max:4},
     {id:'feather',name:'游隙灰羽',desc:'闪避率 +5 个百分点。',max:4},
     {id:'guard',name:'鳞片护肩',desc:'所受伤害降低 9%。',max:4},
     {id:'spark',name:'灼裂火花',desc:'战技额外造成 25% 伤害。',max:4},
-    {id:'psalm',name:'缄火咏唱',desc:'施放祷告后，下一次战技蓝耗减少 4。',max:1},
+    {id:'psalm',name:'缄火咏唱',desc:'施放祷告后，下一次战技消耗减少 4 FP。',max:1},
     {id:'after',name:'回声镜',desc:'闪避累计两次后，下一次魔法造成 50% 额外伤害。',max:1},
-    {id:'siphon',name:'黑蜡灯芯',desc:'每第三次普攻额外回复 3 蓝。',max:1},
+    {id:'siphon',name:'黑蜡灯芯',desc:'每第三次普攻额外恢复 3 FP。',max:1},
     {id:'mend',name:'炉誓',desc:'进入战斗时恢复 7 生命。',max:3},
     {id:'grit',name:'坚振刻纹',desc:'力量 +2，生命上限 +5。',max:4},
     {id:'flow',name:'空步刻纹',desc:'灵巧 +2。',max:4},
@@ -336,20 +514,83 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     {id:'oath',name:'赫灯刻纹',desc:'信仰 +2。',max:4}
   ];
   const RUNE_STATS={grit:'str',flow:'dex',lore:'int',oath:'fai'};
-  const ROOMS={fight:{title:'战斗',icon:'▰'},elite:{title:'精英战',icon:'◆'},rest:{title:'休息点',icon:'✚'},shop:{title:'游商',icon:'◈'},event:{title:'塔中异事',icon:'◉'},boss:{title:'首领战',icon:'♜'}};
+  const ROOMS={fight:{title:'战斗',icon:'▰'},elite:{title:'精英战',icon:'◆'},rest:{title:'篝火',icon:'✚'},shop:{title:'流浪商人',icon:'◈'},event:{title:'事件',icon:'◉'},boss:{title:'首领战',icon:'♜'}};
   const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
   const weapon=id=>WEAPONS.find(entry=>entry.id===id)||WEAPONS[0];
+  const armor=id=>ARMOR.find(entry=>entry.id===id)||ARMOR[0];
+  const offhand=id=>OFFHANDS.find(entry=>entry.id===id)||OFFHANDS[0];
   const pick=(arr,rng)=>arr[Math.floor(rng()*arr.length)];
   function sample(arr,k,rng){
     const pool=[...arr], result=[];
     while(result.length<k&&pool.length) result.push(...pool.splice(Math.floor(rng()*pool.length),1));
     return result;
   }
+  function weaponKit(source){
+    const value=(raw,cap)=>Number.isFinite(raw)?clamp(Math.floor(raw),0,cap):0;
+    return Object.fromEntries(WEAPONS.map(w=>{
+      const entry=source?.[w.id], grade=value(entry?.grade,GRADES.length-1);
+      return [w.id,{grade,level:value(entry?.level,30),progress:value(entry?.progress,(LIMITS[grade]||1)-1),streak:value(entry?.streak,3)}];
+    }));
+  }
+  function normalizeHeat(values){
+    return Object.fromEntries(HEAT.map(r=>[r.id,Number.isInteger(values?.[r.id])?clamp(values[r.id],0,r.max):0]));
+  }
+  const heatRank=(run,id)=>run.heat?.[id]||0;
+  const heatScore=values=>HEAT.reduce((n,rule)=>n+(values?.[rule.id]||0)*rule.score,0);
+  const enemyTempo=run=>.88**heatRank(run,'haste');
+  function changeHeat(save,id,delta){
+    const rule=HEAT.find(r=>r.id===id);
+    if(save.wins<1||save.run||!rule||Math.abs(delta)!==1) return false;
+    save.heat[id]=clamp(save.heat[id]+delta,0,rule.max);
+    return true;
+  }
+  function recovery(run,amount){return Math.max(0,Math.round(amount*(1-.2*heatRank(run,'wounds'))));}
+  function heal(run,amount){
+    const before=run.hp;
+    run.hp=Math.min(run.maxHP,before+recovery(run,amount));
+    return Math.round(run.hp-before);
+  }
+  const follower=id=>FOLLOWERS.find(entry=>entry.id===id);
+  function followerLevels(values,best){
+    return Object.fromEntries(FOLLOWERS.map(f=>[f.id,best>=f.floor?clamp(Number.isInteger(values?.[f.id])?values[f.id]:1,1,FOLLOWER_MAX):0]));
+  }
+  function followerInfo(save,id){
+    const ally=follower(id), level=save.followers[id];
+    if(!ally||!level) return null;
+    const cost=ally.tier+1+Math.floor((level-1)/2);
+    return {level,cost,chance:Math.max(34,86-(level-1)*6-(ally.tier-1)*5),full:level===FOLLOWER_MAX};
+  }
+  function trainFollower(save,id,rng=Math.random){
+    const data=followerInfo(save,id);
+    if(!data||data.full||save.material<data.cost) return null;
+    save.material-=data.cost;
+    const success=rng()*100<data.chance;
+    if(success) save.followers[id]++;
+    return {success,level:save.followers[id],cost:data.cost};
+  }
+  function supportInfo(ally,level){
+    const base={strike:8,heal:10,interrupt:9,focus:6,ward:16,judgment:17}[ally.effect];
+    const gain={strike:2,heal:2,interrupt:1.5,focus:1,ward:3,judgment:3}[ally.effect];
+    return {amount:Math.round(base+(level-1)*gain),interval:Math.round(Math.max(3.9,ally.interval-(level-1)*.17)*10)/10};
+  }
   function initial(){
-    return {version:1,gold:142,forge:0,charms:['thread'],focus:'thread',weapons:Object.fromEntries(WEAPONS.map(w=>[w.id,{grade:0,level:0,progress:0,streak:0}])),chosen:'blade',draft:{str:0,dex:0,int:0,fai:0},spells:{prayer:'heal',spell:'dart'},seen:[],defeated:[],best:0,runs:0,wins:0,sound:false,run:null};
+    return {version:1,gold:142,forge:0,charms:['thread'],focus:'thread',weapons:weaponKit(),chosen:'blade',armor:'cloth',offhand:'none',draft:{str:0,dex:0,int:0,fai:0},spells:{prayer:'heal',spell:'dart'},seen:[],defeated:[],best:0,runs:0,wins:0,heat:normalizeHeat(),bestHeat:0,followers:followerLevels(null,0),companion:null,material:2,sound:false,run:null};
   }
   function startingStats(save){return Object.fromEntries(Object.keys(ATTR).map(key=>[key,10+save.draft[key]]));}
   function canEquip(item,stats){return Object.entries(item.req).every(([stat,need])=>stats[stat]>=need);}
+  function eligibleGear(id,stats,getItem){
+    const item=getItem(id);
+    return canEquip(item,stats)?item:getItem();
+  }
+  function armorFor(run){return eligibleGear(run.armor,run.stats,armor);}
+  function offhandFor(run){return eligibleGear(run.offhand,run.stats,offhand);}
+  function equipmentLoad(run){
+    const max=42+(run.stats.str-10)*2.25;
+    const used=weapon(run.weapon).weight+armorFor(run).weight+offhandFor(run).weight;
+    const ratio=used/max;
+    const type=ratio>=1?'over':ratio>=.7?'heavy':ratio>=.3?'medium':'light';
+    return {used,max,ratio,type};
+  }
   function allocated(save){return Object.values(save.draft).reduce((sum,n)=>sum+n,0);}
   function forgeInfo(save,id){
     const item=save.weapons[id];
@@ -378,7 +619,11 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   function newRun(save,rng=Math.random){
     const stats=startingStats(save);
     if(!canEquip(weapon(save.chosen),stats)) return null;
-    const run={floor:1,cleared:0,stage:'route',gold:0,hp:120,maxHP:120,fp:36,maxFP:36,stats,weapon:save.chosen,spells:normalizeSpells(save.spells,stats),kit:structuredClone(save.weapons),boons:{},room:null,battle:null,offer:[],outcome:null,bosses:[],bossUsed:[],options:[]};
+    const kit=weaponKit(save.weapons);
+    const companion=save.companion&&save.followers[save.companion]?{id:save.companion,level:save.followers[save.companion]}:null;
+    const heat=normalizeHeat(save.wins>=1?save.heat:null);
+    const maxHP=120-15*heat.frailty;
+    const run={floor:1,cleared:0,stage:'route',gold:0,material:0,hp:maxHP,maxHP,fp:36,maxFP:36,stats,weapon:save.chosen,armor:eligibleGear(save.armor,stats,armor).id,offhand:eligibleGear(save.offhand,stats,offhand).id,spells:normalizeSpells(save.spells,stats),heat,companion,kit,boons:{},room:null,battle:null,offer:[],outcome:null,bosses:[],bossUsed:[],options:[]};
     route(run,rng);
     return run;
   }
@@ -397,7 +642,12 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     run.options=kinds.map(kind=>({kind,enemy:['fight','elite','boss'].includes(kind)?roomEnemy(run,kind,rng):null}));
   }
   function boons(run,id){return run.boons[id]||0;}
-  function dodge(run){return clamp(.06+(run.stats.dex-10)*.013+boons(run,'feather')*.05,.03,.62);}
+  function dodge(run){
+    const {type}=equipmentLoad(run);
+    if(type==='over') return 0;
+    const adjustment=type==='light'?.025:type==='heavy'?-.065:0;
+    return clamp(.06+(run.stats.dex-10)*.013+boons(run,'feather')*.05+adjustment,.01,.62);
+  }
   function damage(run){
     const item=weapon(run.weapon), forged=run.kit[item.id];
     const bonus=Object.entries(item.scaling).reduce((total,[k,v])=>total+(run.stats[k]-10)*v,0);
@@ -410,16 +660,22 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   function normalizeSpells(values,stats){
     return Object.fromEntries(['prayer','spell'].map(type=>[type,spellFor(type,values?.[type],stats).id]));
   }
-  function move(run,skill){return skill.id==='art'?{...skill,name:weapon(run.weapon).art}:spellFor(skill.id,run.spells?.[skill.id],run.stats);}
+  function move(run,skill){
+    if(skill.id!=='art') return spellFor(skill.id,run.spells?.[skill.id],run.stats);
+    const secondary=offhandFor(run).tech;
+    if(secondary) return {...secondary,tool:true};
+    const {art,kind,cost,cd,power}=weapon(run.weapon);
+    return {name:art,kind,cost,cd,power};
+  }
   function cost(run,skill){return move(run,skill).cost-(skill.id==='art'&&run.battle?.prayerArt?4:0);}
   function availableBoons(run,rng){return sample(BOONS.filter(b=>boons(run,b.id)<b.max),3,rng).map(b=>b.id);}
   function applyBoon(run,id){
     const boon=BOONS.find(b=>b.id===id);
     if(!boon||boons(run,id)>=boon.max) return false;
     run.boons[id]=boons(run,id)+1;
-    if(id==='pulse'){run.maxHP+=16;run.hp=Math.min(run.maxHP,run.hp+24);}
+    if(id==='pulse'){run.maxHP+=16;heal(run,24);}
     if(id==='well'){run.maxFP+=8;run.fp=Math.min(run.maxFP,run.fp+8);}
-    if(id==='grit'){run.maxHP+=5;run.hp+=5;}
+    if(id==='grit'){run.maxHP+=5;heal(run,5);}
     if(RUNE_STATS[id]) run.stats[RUNE_STATS[id]]+=2;
     return true;
   }
@@ -431,10 +687,12 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const pattern=PATTERNS[enemy.pattern];
     const f=run.floor, elite=kind==='elite';
     const sizeModifier={hulk:1.12,brute:1.06,wraith:.92,sage:.93};
-    const maxHP=enemy.boss?(f===5?270:500)*(sizeModifier[enemy.form]||1):(41+f*12)*(elite?1.42:1);
-    run.stage='combat';run.fp=run.maxFP;run.hp=Math.min(run.maxHP,run.hp+boons(run,'mend')*7);
+    const rawHP=enemy.boss?(f===5?270:500)*(sizeModifier[enemy.form]||1):(41+f*12)*(elite?1.42:1);
+    const maxHP=Math.round(rawHP*(1+.15*heatRank(run,'vigor')));
+    const rawAttack=(enemy.boss?(f===5?17:27):4.5+f*1.22)*(elite?1.2:1);
+    run.stage='combat';run.fp=run.maxFP;heal(run,boons(run,'mend')*7);
     if(enemy.boss) run.bossUsed.push(enemy.id);
-    run.battle={hp:Math.round(maxHP),maxHP:Math.round(maxHP),attack:(enemy.boss?(f===5?17:27):4.5+f*1.22)*(elite?1.2:1),t:0,nextAuto:.76,nextEnemy:pattern.interval,wind:0,ward:0,flurry:0,flurryClock:0,burn:0,cool:{art:0,prayer:0,spell:0},prayerArt:false,dodges:0,swingCount:0,phase:1,prayerGuard:0,log:'普攻自动进行。技能消耗共用蓝条。',fx:{playerMotion:0,enemyMotion:0,hit:null}};
+    run.battle={hp:maxHP,maxHP,attack:rawAttack*(1+.12*heatRank(run,'fury')),t:0,nextAuto:.76,nextEnemy:pattern.interval*enemyTempo(run),wind:0,ward:0,flurry:0,flurryClock:0,burn:0,cool:{art:0,prayer:0,spell:0},prayerArt:false,dodges:0,swingCount:0,phase:1,prayerGuard:0,allyTime:run.companion?2.8:0,allyShield:0,log:'普通攻击自动进行。战技、祷告与魔法消耗专注值。',fx:{playerMotion:0,enemyMotion:0,hit:null}};
     return true;
   }
   function showHit(battle,side,text,color){battle.fx.hit={side,text:String(text),color,life:.58};}
@@ -447,14 +705,23 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   function enemyHit(run,pattern,multiplier,rng){
     const b=run.battle, p=PATTERNS[pattern];
     b.fx.enemyMotion=1;
-    if(rng()<dodge(run)){
+    const evade=dodge(run), roll=rng();
+    if(roll<evade){
       b.dodges++;b.log='闪避成功。';showHit(b,'player','闪避','#b9da98');return;
     }
-    const armor=(1-boons(run,'guard')*.09)*(b.prayerGuard>0?.64:1);
-    const hit=Math.max(1,Math.round(b.attack*p.power*multiplier*armor));
-    run.hp=Math.max(0,run.hp-hit);showHit(b,'player',`−${hit}`,p.color);b.log=`${p.label}造成 ${hit} 伤害。`;
-    if(pattern==='hex'){run.fp=Math.max(0,run.fp-4);b.log+=' 失去 4 点蓝。';}
-    if(pattern==='leech'){const healed=Math.round(hit*.8);b.hp=Math.min(b.maxHP,b.hp+healed);b.log+=` 敌人回复 ${healed} 生命。`;}
+    const arcane=pattern==='hex'||pattern==='ember';
+    const protective=armorFor(run), shield=offhandFor(run);
+    const blocked=!arcane&&roll<evade+(1-evade)*shield.block;
+    const mitigation=(1-boons(run,'guard')*.09)*(b.prayerGuard>0?.64:1)*(1-(arcane?protective.arcane:protective.defense))*(blocked?1-shield.cut:1);
+    const rawHit=Math.max(1,Math.round(b.attack*p.power*multiplier*mitigation));
+    const absorbed=Math.min(rawHit,b.allyShield||0);
+    const hit=rawHit-absorbed;
+    b.allyShield=Math.max(0,(b.allyShield||0)-absorbed);
+    run.hp=Math.max(0,run.hp-hit);showHit(b,'player',blocked?`格挡 −${hit}`:`−${hit}`,blocked?'#cad8ca':p.color);
+    b.log=blocked?`${shield.name}格挡，受到 ${hit} 伤害。`:`${p.label}造成 ${hit} 伤害。`;
+    if(absorbed) b.log+=` 随从护盾吸收 ${absorbed} 伤害。`;
+    if(pattern==='hex'){run.fp=Math.max(0,run.fp-4);b.log+=' 失去 4 FP。';}
+    if(pattern==='leech'&&hit){const healed=Math.round(hit*.8);b.hp=Math.min(b.maxHP,b.hp+healed);b.log+=` 敌人回复 ${healed} 生命。`;}
     if(pattern==='ember'){b.burn=3;}
   }
   function interrupt(b){
@@ -463,6 +730,43 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     return true;
   }
   function visualCast(b,kind,color){b.fx.cast={kind,color,life:.39};}
+  function addBleed(run,n){
+    const b=run.battle, limit=run.room.enemy.boss?6:5;
+    b.bleed=(b.bleed||0)+n;
+    if(b.bleed<limit||b.hp<=0) return 0;
+    b.bleed-=limit;
+    return hurtEnemy(run,Math.max(4,Math.round(b.maxHP*.09)),true,'#ef907f');
+  }
+  function useArt(run,action){
+    const b=run.battle, item=weapon(run.weapon), kind=action.kind;
+    b.fx.playerMotion=1;b.prayerArt=false;
+    const opening=(kind==='stance'||kind==='pierce')&&(b.wind>0||b.ward>0);
+    const stopped=kind==='stagger'&&interrupt(b);
+    const toolStat=kind==='quick'?'dex':kind==='stagger'?'str':'fai';
+    const base=action.tool?14+(run.stats[toolStat]-10)*1.25+run.floor*.7:damage(run);
+    const value=base*action.power*(opening?1.19:1)*(1+boons(run,'spark')*.25);
+    const pierce=kind==='pierce'||kind==='stagger'||kind==='channel'||kind==='sacred'||opening;
+    const color=kind==='fire'?'#ef9863':kind==='channel'?'#a9c6ff':kind==='bleed'?'#ef9a89':'#ffd28d';
+    const visual=kind==='stagger'?'hammer':kind==='guard'?'staff':kind==='sacred'?'bolt':kind==='fire'||kind==='channel'||action.tool||item.shape==='bow'?'dart':'blade';
+    visualCast(b,visual,color);
+    const damageDone=hurtEnemy(run,value,pierce,color);
+    let effect=stopped?'，打断蓄势':opening?'，抓住破绽':'';
+    switch(kind){
+      case 'stagger':if(b.ward>0){b.ward=0;effect='，破坏架盾';}break;
+      case 'guard':b.prayerGuard=Math.max(b.prayerGuard,2.4);effect='，暂时提高减伤';break;
+      case 'bleed':{const bleed=addBleed(run,3);effect=bleed?`，出血追加 ${bleed} 伤害`:'，积累出血';break;}
+      case 'quick':b.nextAuto=Math.min(.18,b.nextAuto);effect='，提前下一次普通攻击';break;
+      case 'pierce':if(!effect) effect='，穿透护盾';break;
+      case 'sweep':b.repeatArt={clock:.18,damage:value*.46};effect='，随后追加一击';break;
+      case 'channel':run.fp=Math.min(run.maxFP,run.fp+3);effect='，恢复 3 FP';break;
+      case 'fire':b.enemyFire={clock:3,dps:3+run.stats.fai*.15};effect='，附加灼烧';break;
+      case 'sacred':{
+        const healed=heal(run,7+(run.stats.fai-10)*.85);
+        effect=`，恢复 ${healed} 生命`;break;
+      }
+    }
+    b.log=`${action.name}造成 ${damageDone} 伤害${effect}。`;
+  }
   function cast(run,id){
     if(run.stage!=='combat') return false;
     const b=run.battle, skill=SKILLS.find(s=>s.id===id);
@@ -470,22 +774,12 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const action=move(run,skill);
     run.fp-=cost(run,skill);b.cool[id]=action.cd;
     if(id==='art'){
-      b.fx.playerMotion=1;b.prayerArt=false;
-      const item=weapon(run.weapon);
-      const stance=item.id==='blade'&&(b.wind>0||b.ward>0);
-      const stopped=item.id==='hammer'&&interrupt(b);
-      if(item.id==='staff') b.prayerGuard=Math.max(b.prayerGuard,2.4);
-      visualCast(b,item.id,'#ffd28d');
-      const n=hurtEnemy(run,damage(run)*item.power*(stance?1.19:1)*(1+boons(run,'spark')*.25),item.id==='hammer'||stance,'#ffd28d');
-      const effect=stopped?'，打断蓄势':stance?'，抓住敌人破绽':item.id==='staff'?'，短暂格挡':'';
-      b.log=`${item.art}造成 ${n} 伤害${effect}。`;
+      useArt(run,action);
     }else if(id==='prayer'){
       const faith=run.stats.fai-10;
       b.prayerArt=Boolean(boons(run,'psalm'));
       if(action.id==='heal'){
-        const heal=24+faith*2;
-        const gained=Math.round(Math.min(run.maxHP-run.hp,heal));
-        run.hp=Math.min(run.maxHP,run.hp+heal);
+        const gained=heal(run,24+faith*2);
         visualCast(b,'heal','#e9d598');showHit(b,'player',`+${gained}`,'#e7ca90');b.log=`${action.name}回复 ${gained} 生命。`;
       }else{
         const lightning=action.id==='bolt';
@@ -509,43 +803,83 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     }
     return true;
   }
+  function followAlly(run,dt){
+    const ally=follower(run.companion?.id), b=run.battle;
+    if(!ally) return;
+    b.allyTime=Math.max(0,(b.allyTime??2.8)-dt);
+    if(b.allyTime>0) return;
+    const {amount,interval}=supportInfo(ally,run.companion.level);
+    let result;
+    switch(ally.effect){
+      case 'heal':
+        if(run.maxHP-run.hp<Math.max(1,recovery(run,amount)*.55)) return;
+        result=`恢复 ${heal(run,amount)} 生命`;break;
+      case 'focus':{
+        if(run.maxFP-run.fp<amount*.65) return;
+        const restore=Math.min(amount,run.maxFP-run.fp);
+        run.fp+=restore;result=`恢复 ${Math.round(restore)} FP`;break;
+      }
+      case 'interrupt':
+        if(!interrupt(b)) return;
+        result=`打断蓄势并造成 ${hurtEnemy(run,amount,true,ally.color)} 伤害`;break;
+      case 'ward':
+        if(b.allyShield>0) return;
+        b.allyShield=amount;result=`施加 ${amount} 点护盾`;break;
+      default:{
+        const empowered=ally.effect==='judgment'&&run.room.enemy.boss&&b.phase===2;
+        result=`造成 ${hurtEnemy(run,Math.round(amount*(empowered?1.65:1)),false,ally.color)} 伤害`;
+      }
+    }
+    b.allyTime=interval;b.fx.ally=.54;
+    b.log=`${ally.name}${result}。`;
+  }
   function tick(run,dt,rng=Math.random){
     const b=run.battle, e=run.room.enemy, p=PATTERNS[e.pattern];
     if(b.hp<=0) return 'win';
     if(run.hp<=0) return 'loss';
-    b.t+=dt;run.fp=Math.min(run.maxFP,run.fp+dt*(1.55+boons(run,'current')*.8));
+    b.t+=dt;run.fp=Math.min(run.maxFP,run.fp+dt*(1.55+boons(run,'current')*.8)*(1-.3*heatRank(run,'drain')));
     for(const skill of SKILLS) b.cool[skill.id]=Math.max(0,b.cool[skill.id]-dt);
     for(const key of ['ward','prayerGuard']) b[key]=Math.max(0,b[key]-dt);
-    if(b.burn>0){run.hp=Math.max(0,run.hp-dt*1.65);b.burn-=dt;}
+    if(b.burn>0){run.hp=Math.max(0,run.hp-Math.min(dt,b.burn)*1.65*(1-armorFor(run).arcane));b.burn-=dt;}
     b.fx.playerMotion=Math.max(0,b.fx.playerMotion-dt*4);b.fx.enemyMotion=Math.max(0,b.fx.enemyMotion-dt*3.5);
     if(b.fx.hit) b.fx.hit.life-=dt;
     if(b.fx.cast) b.fx.cast.life-=dt;
+    if(b.fx.ally>0) b.fx.ally-=dt;
     if(b.enemyFire?.clock>0){const seconds=Math.min(dt,b.enemyFire.clock);b.hp=Math.max(0,b.hp-b.enemyFire.dps*seconds);b.enemyFire.clock-=seconds;}
     if(b.follow?.left>0){
       b.follow.clock-=dt;
       if(b.follow.clock<=0){b.follow.left--;b.follow.clock=.18;hurtEnemy(run,b.follow.damage,true,'#a9c6ff');visualCast(b,'dart','#a9c6ff');}
     }
+    if(b.repeatArt){
+      b.repeatArt.clock-=dt;
+      if(b.repeatArt.clock<=0){hurtEnemy(run,b.repeatArt.damage,false,'#ffd28d');visualCast(b,'blade','#ffd28d');b.repeatArt=null;}
+    }
     if(b.hp<=0) return 'win';
     if(e.boss&&b.phase===1&&b.hp<=b.maxHP*.46){b.phase=2;b.log='首领进入第二阶段，出手变快。';b.nextEnemy=Math.min(.63,b.nextEnemy);}
     if(run.hp<=0) return 'loss';
+    followAlly(run,dt);
+    if(b.hp<=0) return 'win';
     b.nextAuto-=dt;
     if(b.nextAuto<=0){
-      b.nextAuto=weapon(run.weapon).interval;b.swingCount++;b.fx.playerMotion=.64;
+      const item=weapon(run.weapon);
+      b.nextAuto=item.interval;b.swingCount++;b.fx.playerMotion=.64;
       hurtEnemy(run,damage(run)*(.94+rng()*.12),false,'#e9d4b0');
+      if(item.kind==='bleed'){const bleed=addBleed(run,1);if(bleed) b.log=`敌人出血，追加 ${bleed} 伤害。`;}
       if(boons(run,'siphon')&&b.swingCount%3===0) run.fp=Math.min(run.maxFP,run.fp+3);
     }
     if(b.hp<=0) return 'win';
-    if(b.flurry>0){b.flurryClock-=dt;if(b.flurryClock<=0){b.flurry--;b.flurryClock=.17;enemyHit(run,e.pattern,b.phase===2?1.15:1,rng);}}
+    const tempo=enemyTempo(run);
+    if(b.flurry>0){b.flurryClock-=dt;if(b.flurryClock<=0){b.flurry--;b.flurryClock=.17*tempo;enemyHit(run,e.pattern,b.phase===2?1.15:1,rng);}}
     if(b.wind>0){
       b.wind-=dt;
       if(b.wind<=0){
         enemyHit(run,e.pattern,b.phase===2?1.15:1,rng);
-        if(e.pattern==='flurry'){b.flurry=b.phase===2?2:1;b.flurryClock=.17;}
-        b.nextEnemy=p.interval*(b.phase===2?.61:1);
+        if(e.pattern==='flurry'){b.flurry=b.phase===2?2:1;b.flurryClock=.17*tempo;}
+        b.nextEnemy=p.interval*tempo*(b.phase===2?.61:1);
       }
     }else{
       b.nextEnemy-=dt;
-      if(b.nextEnemy<=0){b.wind=p.wind*(b.phase===2?.78:1);if(e.pattern==='ward') b.ward=2.1;}
+      if(b.nextEnemy<=0){b.wind=p.wind*tempo*(b.phase===2?.78:1);if(e.pattern==='ward') b.ward=2.1;}
     }
     return run.hp<=0?'loss':null;
   }
@@ -553,6 +887,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const {kind,enemy}=run.room;
     run.cleared=run.floor;
     run.gold+=12+run.floor*4+(kind==='elite'?20:kind==='boss'?run.floor*8+23:0);
+    run.material+=(kind==='boss'?4:kind==='elite'?2:Number(run.floor%2===0));
     if(enemy.boss) run.bosses.push(enemy.id);
     run.offer=availableBoons(run,rng);
     run.stage=run.floor===10?'finish':'loot';
@@ -567,11 +902,13 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     if(!run||run.outcome) return false;
     run.stage='summary';run.outcome=kind;
     save.gold+=run.gold;save.best=Math.max(save.best,run.cleared);save.runs++;
-    if(kind==='win') save.wins++;
+    save.material+=run.material;
+    save.followers=followerLevels(save.followers,save.best);
+    if(kind==='win'){save.wins++;save.bestHeat=Math.max(save.bestHeat,heatScore(run.heat));}
     for(const charm of CHARMS) if(charm.floor<=save.best&&!save.charms.includes(charm.id)) save.charms.push(charm.id);
     return true;
   }
-  return {ATTR,GRADES,WEAPONS,SKILLS,CASTING,CHARMS,PATTERNS,BOONS,ROOMS,clamp,weapon,initial,startingStats,canEquip,allocated,forgeInfo,hammer,newRun,enter,dodge,damage,cost,move,normalizeSpells,applyBoon,cast,tick,floorWin,nextFloor,finish};
+  return {ATTR,GRADES,WEAPONS,ARMOR,OFFHANDS,HEAT,HEAT_MAX,FOLLOWERS,FOLLOWER_MAX,SKILLS,CASTING,CHARMS,PATTERNS,BOONS,ROOMS,clamp,weapon,armor,offhand,armorFor,offhandFor,equipmentLoad,weaponKit,normalizeHeat,heatScore,changeHeat,recovery,heal,follower,followerLevels,followerInfo,trainFollower,supportInfo,initial,startingStats,canEquip,allocated,forgeInfo,hammer,newRun,enter,dodge,damage,cost,move,normalizeSpells,applyBoon,cast,tick,floorWin,nextFloor,finish};
 })();
 
   (() => {
@@ -592,22 +929,27 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       for(const key of Object.keys(Core.ATTR)){
         draft[key]=num(raw.draft?.[key],0,points);points-=draft[key];
       }
-      const weapons={};
-      for(const weapon of Core.WEAPONS){
-        const w=raw.weapons?.[weapon.id];
-        const grade=num(w?.grade,0,Core.GRADES.length-1);
-        const limits=[4,7,11,16,1];
-        weapons[weapon.id]={grade,level:num(w?.level,0,30),progress:num(w?.progress,0,limits[grade]-1),streak:num(w?.streak,0,3)};
-      }
+      const weapons=Core.weaponKit(raw.weapons);
+      const best=num(raw.best,0,10);
+      const unlocked=Core.followerLevels(raw.followers,best);
       const candidate=raw.run;
       const stages=['route','combat','rest','shop','event','loot','summary'];
       const run=candidate&&Array.isArray(candidate.options)&&candidate.stats&&candidate.kit&&candidate.boons&&Array.isArray(candidate.bossUsed)&&Array.isArray(candidate.bosses)&&Array.isArray(candidate.offer)&&candidate.floor>=1&&candidate.floor<=10&&stages.includes(candidate.stage)&&(candidate.stage!=='combat'||candidate.battle?.fx&&candidate.room?.enemy)?candidate:null;
+      if(run){
+        run.kit=Core.weaponKit(run.kit);
+        run.weapon=Core.weapon(run.weapon).id;
+        run.armor=Core.armorFor(run).id;
+        run.offhand=Core.offhandFor(run).id;
+        run.heat=Core.normalizeHeat(run.heat);
+        run.material=num(run.material,0,999);
+        run.companion=Core.follower(run.companion?.id)&&unlocked[run.companion.id]?{id:run.companion.id,level:num(run.companion.level,1,Core.FOLLOWER_MAX)}:null;
+      }
       const spells=Object.fromEntries(Object.entries(Core.CASTING).map(([type,entries])=>[type,entries.some(s=>s.id===raw.spells?.[type])?raw.spells[type]:entries[0].id]));
-      return {version:1,gold:num(raw.gold,0,9000000,defaults.gold),forge:num(raw.forge,0,8),charms:[...new Set(['thread',...charms])],focus:charms.includes(raw.focus)?raw.focus:'thread',weapons,chosen:Core.weapon(raw.chosen).id,draft,spells,seen:list(raw.seen,validIds),defeated:list(raw.defeated,validIds),best:num(raw.best,0,10),runs:num(raw.runs,0,999999),wins:num(raw.wins,0,999999),sound:Boolean(raw.sound),run};
+      return {version:1,gold:num(raw.gold,0,9000000,defaults.gold),forge:num(raw.forge,0,8),charms:[...new Set(['thread',...charms])],focus:charms.includes(raw.focus)?raw.focus:'thread',weapons,chosen:Core.weapon(raw.chosen).id,armor:Core.armor(raw.armor).id,offhand:Core.offhand(raw.offhand).id,draft,spells,seen:list(raw.seen,validIds),defeated:list(raw.defeated,validIds),best,runs:num(raw.runs,0,999999),wins:num(raw.wins,0,999999),heat:Core.normalizeHeat(raw.heat),bestHeat:num(raw.bestHeat,0,Core.HEAT_MAX),followers:unlocked,companion:Core.follower(raw.companion)&&unlocked[raw.companion]?raw.companion:null,material:num(raw.material,0,9000000,defaults.material),sound:Boolean(raw.sound),run};
     }catch{return defaults;}
   }
   let save=readSave();
-  let tab='tower', forgeWeapon=save.chosen, bookGroup='all', onlyDefeated=false, forgeResult=null;
+  let tab='tower', forgeWeapon=save.chosen, bookGroup='all', onlyDefeated=false, forgeResult=null, allyResult=null;
   let paused=save.run?.stage==='combat', retreatConfirm=false, lastFrame=0, lastPaint=0, lastSave=0;
   let audioContext=null;
   const bookIcons=new Map();
@@ -635,8 +977,11 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       });
     }catch{/* Gameplay continues when audio is unavailable. */}
   }
-  function requirements(item){return Object.entries(item.req).map(([k,v])=>`${Core.ATTR[k]} ${v}`).join(' · ');}
-  function scaling(item){return Object.keys(item.scaling).map(k=>Core.ATTR[k]).join('、');}
+  function requirements(item){return Object.entries(item.req).map(([k,v])=>`${Core.ATTR[k]} ${v}`).join(' · ')||'无属性要求';}
+  function scaling(item){
+    const letter=value=>value>=1.1?'S':value>=.90?'A':value>=.65?'B':value>=.43?'C':value>=.22?'D':'E';
+    return Object.entries(item.scaling).map(([k,v])=>`${Core.ATTR[k]} ${letter(v)}`).join(' · ');
+  }
   function header(){
     $('#bank').textContent=gold(save.gold);
     const audio=$('#audio');audio.setAttribute('aria-pressed',String(save.sound));audio.setAttribute('aria-label',save.sound?'关闭音效':'开启音效');audio.textContent=save.sound?'♪':'♫';
@@ -645,37 +990,67 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       else button.removeAttribute('aria-current');
     }
   }
-  function weapons(selected, action, stats, kit=save.weapons){
-    return `<div class="weapon-grid">${Core.WEAPONS.map(w=>{
-      const item=kit[w.id], valid=!stats||Core.canEquip(w,stats);
-      return `<button type="button" class="weapon${w.id===selected?' selected':''}" data-action="${action}" data-key="${w.id}" aria-pressed="${w.id===selected}" ${action==='run-weapon'&&!valid?'disabled':''}><b>${w.name} <span class="gold">+${item.level}</span></b><small>${valid?Core.GRADES[item.grade]:`<em>属性未达标</em>`}</small></button>`;
-    }).join('')}</div>`;
+  function weapons(selected, slot, stats, kit=save.weapons){
+    const categories=[...new Set(Core.WEAPONS.map(w=>w.family))];
+    const groups=categories.map(category=>`<optgroup label="${category}">${Core.WEAPONS.filter(w=>w.family===category).map(w=>{
+      const valid=!stats||Core.canEquip(w,stats), item=kit[w.id];
+      return `<option value="${w.id}" ${w.id===selected?'selected':''} ${slot==='run'&&!valid?'disabled':''}>${w.name} +${item.level}${valid?'':` · 需${requirements(w)}`}</option>`;
+    }).join('')}</optgroup>`).join('');
+    return `<div class="casting-item"><label class="small muted" for="main-weapon">${slot==='forge'?'选择强化武器':'右手武器'}</label><select id="main-weapon" data-weapon-slot="${slot}">${groups}</select></div>`;
+  }
+  function weaponProfile(w,run,valid){
+    const art=Core.move(run,Core.SKILLS[0]);
+    const attack=valid?` · 攻击力 ${Math.round(Core.damage(run))}`:'';
+    const desc=art.tool?Core.offhandFor(run).desc:w.desc;
+    return `<div class="gear-profile"><p class="small ${valid?'muted':'bad'}">所需能力值　${requirements(w)}</p><p class="rules">能力补正　${scaling(w)}${attack}</p><p class="small gold">${art.tool?'忍具':'战技'}　${art.name} · ${art.cost} FP</p><p class="rules">${desc}</p></div>`;
+  }
+  function equipmentPanel(run){
+    const load=Core.equipmentLoad(run);
+    const names={light:'轻负重',medium:'中负重',heavy:'重负重',over:'超负重'};
+    const {stats}=run;
+    return `<details class="panel loadout" data-section="gear"><summary><b>防具与副手</b> <span class="small ${load.type==='over'?'bad':'muted'}">${names[load.type]} · 闪避 ${Math.round(Core.dodge(run)*100)}%</span></summary><div class="stack"><p class="rules">装备重量 ${load.used} / ${load.max.toFixed(1)}。轻负重提高闪避，重负重降低闪避。</p>${['armor','offhand'].map(slot=>{
+      const isArmor=slot==='armor', options=isArmor?Core.ARMOR:Core.OFFHANDS;
+      const active=isArmor?Core.armorFor(run):Core.offhandFor(run);
+      const effect=isArmor?`物理减伤 ${Math.round(active.defense*100)}% · 术法减伤 ${Math.round(active.arcane*100)}%`:active.block?`格挡率 ${Math.round(active.block*100)}% · 格挡减伤 ${Math.round(active.cut*100)}%`:'';
+      return `<div class="casting-item"><label class="small" for="gear-${slot}">${isArmor?'防具':'左手装备'}</label><select id="gear-${slot}" data-gear-slot="${slot}">${options.map(item=>`<option value="${item.id}" ${item.id===active.id?'selected':''} ${Core.canEquip(item,stats)?'':'disabled'}>${item.name} · 重量 ${item.weight} · ${requirements(item)}</option>`).join('')}</select><p class="rules">${active.desc}${effect?` ${effect}。`:''}</p></div>`;
+    }).join('')}</div></details>`;
   }
   function castingLoadout(values,stats){
     const selected=Core.normalizeSpells(values,stats);
-    return `<details class="panel loadout"><summary><b>祷告与魔法</b> <span class="small muted">可更换</span></summary><div class="stack">${['prayer','spell'].map(type=>{
+    return `<details class="panel loadout" data-section="casting"><summary><b>记忆法术</b> <span class="small muted">祷告与魔法</span></summary><div class="stack">${['prayer','spell'].map(type=>{
       const [label,stat]=type==='prayer'?['祷告','fai']:['魔法','int'];
       const entries=Core.CASTING[type], current=entries.find(a=>a.id===selected[type]);
-      return `<div class="casting-item"><label class="small" for="loadout-${type}">${label} · ${Core.ATTR[stat]} ${stats[stat]}</label><select id="loadout-${type}" data-cast-type="${type}">${entries.map(a=>`<option value="${a.id}" ${a.id===current.id?'selected':''} ${stats[stat]>=a.need?'':'disabled'}>${a.name} · ${Core.ATTR[stat]} ${a.need}</option>`).join('')}</select><p class="rules">${current.cost} 蓝 · ${current.desc}</p></div>`;
+      return `<div class="casting-item"><label class="small" for="loadout-${type}">${label} · ${Core.ATTR[stat]} ${stats[stat]}</label><select id="loadout-${type}" data-cast-type="${type}">${entries.map(a=>`<option value="${a.id}" ${a.id===current.id?'selected':''} ${stats[stat]>=a.need?'':'disabled'}>${a.name} · ${Core.ATTR[stat]} ${a.need}</option>`).join('')}</select><p class="rules">${current.cost} FP · ${current.desc}</p></div>`;
+    }).join('')}</div></details>`;
+  }
+  function heatPanel(){
+    if(save.wins===0) return `<div class="panel between heat-locked"><b>热度挑战</b><span class="small muted">首次通关十层后解锁</span></div>`;
+    const score=Core.heatScore(save.heat);
+    return `<details class="panel loadout heat-panel" data-section="heat"><summary><b>热度挑战</b> <span class="small gold">${score} / ${Core.HEAT_MAX}</span></summary><div class="stack"><p class="rules">挑战条件可以叠加，踏入雾门后生效。最高通关热度 ${save.bestHeat}。</p>${Core.HEAT.map(rule=>{
+      const level=save.heat[rule.id];
+      return `<div class="heat-rule"><div><b>${rule.name}</b><p class="rules">${rule.desc} 每级 +${rule.score} 热度。</p></div><div class="attr-controls"><button type="button" class="step" data-action="heat-less" data-key="${rule.id}" aria-label="降低${rule.name}" ${level===0?'disabled':''}>−</button><strong>${level}/${rule.max}</strong><button type="button" class="step" data-action="heat-more" data-key="${rule.id}" aria-label="提高${rule.name}" ${level===rule.max?'disabled':''}>+</button></div></div>`;
     }).join('')}</div></details>`;
   }
   function home(){
     const item=Core.weapon(save.chosen), stats=Core.startingStats(save), left=4-Core.allocated(save), valid=Core.canEquip(item,stats);
+    const build={weapon:save.chosen,stats,armor:save.armor,offhand:save.offhand,kit:save.weapons,boons:{}};
     const attributes=Object.entries(Core.ATTR).map(([id,name])=>`<div class="attribute"><span>${name}</span><div class="attr-controls"><button type="button" class="step" data-action="stat-minus" data-key="${id}" aria-label="降低${name}" ${save.draft[id]===0?'disabled':''}>−</button><b>${stats[id]}</b><button type="button" class="step" data-action="stat-plus" data-key="${id}" aria-label="增加${name}" ${left===0?'disabled':''}>+</button></div></div>`).join('');
-    return `<section class="hero" aria-label="废垒钟塔的像素场景"><div><span class="cap">塔门 · 出征准备</span><h1>烬冠之塔</h1><p>登十层废垒，把战利金币带回铁匠铺。</p></div></section>
-      <div class="pad stack"><div class="panel stack"><div class="between"><h2>出征装备</h2><span class="pill">可分配 ${left} 点</span></div>
-      ${weapons(save.chosen,'home-weapon',stats)}<p class="small ${valid?'muted':'bad'}">装备门槛 ${requirements(item)}　·　补正 ${scaling(item)}</p>
-      <div class="attr-grid">${attributes}</div></div>${castingLoadout(save.spells,stats)}
-      <button type="button" class="btn primary block" data-action="start" ${valid?'':'disabled'}>进入高塔</button>
-      <p class="rules">普攻自动进行。战技、祷告和魔法共用蓝条。灵巧提高自动闪避率。</p></div>`;
+    return `<section class="hero" aria-label="废垒钟塔的像素场景"><div><h1>烬冠之塔</h1><p>登十层废垒，带着金币归来。</p></div></section>
+      <div class="pad stack"><div class="panel stack"><div class="between"><h2>装备与能力值</h2><span class="pill">可分配 ${left} 点</span></div>
+      ${weapons(save.chosen,'home',stats)}${weaponProfile(item,build,valid)}
+      <div class="attr-grid">${attributes}</div></div>
+      <button type="button" class="btn primary block" data-action="start" ${valid?'':'disabled'}>踏入雾门</button>
+      ${heatPanel()}${equipmentPanel(build)}${castingLoadout(save.spells,stats)}
+      <p class="rules">随行　${Core.follower(save.companion)?.name||'单独行动'}　<button type="button" class="textbtn" data-action="tab" data-key="allies">选择随从</button></p>
+      <p class="rules">自动普通攻击。战技、祷告与魔法消耗专注值（FP）。灵巧提高闪避率。</p></div>`;
   }
   function forge(){
     const w=Core.weapon(forgeWeapon), item=save.weapons[w.id], data=Core.forgeInfo(save,w.id);
     const upgrade=100+save.forge*70;
     const resultText=forgeResult?`${forgeResult.success?`锻造成功 · 强化 +${forgeResult.after}`:forgeResult.before===0?'锻造失败 · 已达 +0 下限':`锻造失败 · 强化 +${forgeResult.before} 变为 +${forgeResult.after}`}${forgeResult.refund?` · 返还 ${forgeResult.refund} 金币`:''}${forgeResult.promoted?` · 升品至${Core.GRADES[item.grade]}`:''}`:'每锤计入升品。失败扣本次金币，强化下降一级，最低 +0。';
-    return `<div class="screen-title"><h1>铁匠铺</h1><p class="muted">使用金币强化武器。品质随锻造次数上升。</p></div><div class="pad stack">
-      ${weapons(forgeWeapon,'forge-weapon')}
-      <div class="panel forge-title"><canvas id="crest" width="48" height="48" aria-hidden="true"></canvas><div><span class="pill">${Core.GRADES[item.grade]}</span><h2>${w.name} +${item.level}</h2><p class="small muted">门槛 ${requirements(w)}　·　${w.art}</p></div></div>
+    return `<div class="screen-title"><h1>武器强化</h1><p class="muted">使用金币强化武器。品质随锻造次数上升。</p></div><div class="pad stack">
+      ${weapons(forgeWeapon,'forge')}
+      <div class="panel forge-title"><canvas id="crest" width="48" height="48" aria-hidden="true"></canvas><div><span class="pill">${Core.GRADES[item.grade]}</span><h2>${w.name} +${item.level}</h2><p class="small muted">${requirements(w)}　·　重量 ${w.weight}</p><p class="rules">基础攻击 ${w.base} · ${w.art} · ${w.cost} FP</p></div></div>
       <div class="stats-grid"><div class="stat"><b>${data.chance}%</b><span>锻造成功率</span></div><div class="stat"><b>${data.full?'封顶':data.cost}</b><span>本次金币</span></div><div class="stat"><b>${data.need?`${item.progress} / ${data.need}`:'已满'}</b><span>升品进度</span></div></div>
       <div class="gradebar" aria-label="升品进度" role="progressbar" aria-valuenow="${data.need?item.progress:1}" aria-valuemax="${data.need||1}"><span style="width:${data.need?100*item.progress/data.need:100}%"></span></div>
       <div class="two"><button type="button" class="btn primary" data-action="hammer" ${data.full||save.gold<data.cost?'disabled':''}>落锤</button><button type="button" class="btn" data-action="forge-up" ${save.forge===8||save.gold<upgrade?'disabled':''}>${save.forge===8?'工坊已满级':`升级工坊 · ${upgrade}`}</button></div>
@@ -688,17 +1063,30 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     if(!bookIcons.has(enemy.id)) bookIcons.set(enemy.id,Art.portrait(enemy.form,enemy.color,enemy.id));
     return bookIcons.get(enemy.id);
   }
+  function allies(){
+    const tier=['旅途同伴','关键盟友','传奇人物'];
+    return `<div class="screen-title"><h1>随从</h1><p class="muted">出征时可带一名随从，其援助在战斗中自动触发。</p></div><div class="pad stack"><div class="panel between"><div><b class="gold">${gold(save.material)} 魂晶</b><p class="rules">通过偶数层战斗或击败精英、首领获得，结算时带回。</p></div><button type="button" class="btn quiet" data-action="ally-bench" ${save.companion?'':'disabled'}>单独行动</button></div>
+      ${Core.FOLLOWERS.map(ally=>{
+        const data=Core.followerInfo(save,ally.id), selected=save.companion===ally.id;
+        const icon=portrait(ally);
+        const result=allyResult?.id===ally.id?`<p class="small ${allyResult.success?'good':'bad'}" role="status">${allyResult.success?`培养成功 · 等级 ${allyResult.level}`:`培养失败 · 消耗 ${allyResult.cost} 魂晶 · 当前等级 ${allyResult.level}`}</p>`:'';
+        const rank=data?Core.supportInfo(ally,data.level):null;
+        const units={strike:'伤害',heal:'生命',interrupt:'伤害',focus:'FP',ward:'护盾',judgment:'伤害'};
+        return `<article class="panel ally-card ${selected?'ally-active':''}"><div class="ally-head"><img src="${icon}" alt="" width="44" height="44"><div><span class="small muted">${tier[ally.tier-1]} · ${ally.role}</span><h2>${ally.name}</h2></div><span class="pill">${data?`等级 ${data.level}`:'未招募'}</span></div><p class="rules">${ally.desc}</p>
+          ${data?`<p class="small gold">${rank.amount} ${units[ally.effect]} · ${rank.interval} 秒间隔</p><div class="two"><button type="button" class="btn quiet ${selected?'selected':''}" data-action="ally-select" data-key="${ally.id}" aria-pressed="${selected}" ${selected?'disabled':''}>${selected?'已选为随从':'选择随行'}</button><button type="button" class="btn ${data.full?'quiet':'primary'}" data-action="ally-train" data-key="${ally.id}" ${data.full||save.material<data.cost?'disabled':''}>${data.full?'已满级':`培养 · ${data.cost} 魂晶`}</button></div>${data.full?'':`<p class="rules">成功率 ${data.chance}%。消耗魂晶，成功升一级。</p>`}${result}`:`<p class="small gold">通过第 ${ally.floor} 层并结算后加入</p>`}</article>`;
+      }).join('')}</div>`;
+  }
   function book(){
     const entries=BOSSES.filter(e=>(bookGroup==='all'||e.group===bookGroup)&&(!onlyDefeated||save.defeated.includes(e.id)));
     const groups=[['all','全部'],['base','本体主线参照'],['dlc','DLC 参照']];
-    return `<div class="screen-title"><h1>敌人图鉴</h1><p class="muted">已击败 ${save.defeated.length} / ${BOSSES.length} 个原创首领。</p></div><div class="pad stack"><div class="flexline">
+    return `<div class="screen-title"><h1>首领图鉴</h1><p class="muted">已击败 ${save.defeated.length} / ${BOSSES.length} 位首领。</p></div><div class="pad stack"><div class="flexline">
       ${groups.map(([id,label])=>`<button type="button" class="btn quiet${bookGroup===id?' selected':''}" data-action="book-group" data-key="${id}" aria-pressed="${bookGroup===id}">${label}</button>`).join('')}
       <button type="button" class="btn quiet${onlyDefeated?' selected':''}" data-action="book-filter" aria-pressed="${onlyDefeated}">已击败</button></div>
       <div class="booklist">${entries.length?entries.map(e=>`<article class="bookrow"><img alt="" width="40" height="40" src="${portrait(e)}"><div><b>${e.name}</b><p>${e.trait}</p></div><span class="small ${save.defeated.includes(e.id)?'good':'muted'}">${save.defeated.includes(e.id)?'已击败':save.seen.includes(e.id)?'已遭遇':`第 ${e.tier===1?5:10} 层`}</span></article>`).join(''):'<p class="panel muted">击败首领后，图鉴会记录你的战绩。</p>'}</div></div>`;
   }
   function runHeader(run){
     const floorCells=Array.from({length:10},(_,i)=>{const v=i+1;return `<span class="${v===run.floor?'here':v<=run.cleared?'done':''} ${v===5||v===10?'bossfloor':''}">${v}</span>`;}).join('');
-    return `<header class="routeheader"><div class="between"><b>第 ${run.floor} 层 <span class="small muted">/ 10</span></b><span class="small gold"><span class="coin" aria-hidden="true"></span> 本局 ${gold(run.gold)}</span></div><div class="floorline" aria-hidden="true">${floorCells}</div></header>`;
+    return `<header class="routeheader"><div class="between"><b>第 ${run.floor} 层 <span class="small muted">/ 10</span></b><span class="small gold"><span class="coin" aria-hidden="true"></span> ${gold(run.gold)} 金币${run.material?` · ${run.material} 魂晶`:''}</span></div><div class="floorline" aria-hidden="true">${floorCells}</div>${Core.heatScore(run.heat)?`<p class="small heat-label">热度 ${Core.heatScore(run.heat)}</p>`:''}</header>`;
   }
   function retreat(){
     return retreatConfirm?`<div class="panel stack"><p>带走已赚的金币并结束本局？</p><div class="two"><button type="button" class="btn warn" data-action="retreat">确认撤离</button><button type="button" class="btn quiet" data-action="retreat-toggle">继续挑战</button></div></div>`:'<button type="button" class="textbtn" data-action="retreat-toggle">撤离结算</button>';
@@ -707,23 +1095,24 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const zone=region(run.floor);
     const options=run.options.map((o,i)=>{
       const data=Core.ROOMS[o.kind];
-      const desc=o.enemy?o.enemy.name:o.kind==='rest'?'回复 42% 生命':o.kind==='shop'?'用本局金币换奖励':'捡金币，或用生命换取更多';
+      const desc=o.enemy?o.enemy.name:o.kind==='rest'?`恢复 ${Core.recovery(run,Math.ceil(run.maxHP*.42))} 生命`:o.kind==='shop'?'用本局金币换奖励':'捡金币，或用生命换取更多';
       return `<button type="button" class="choice route-card ${o.kind==='boss'?'boss-choice':''}" data-action="enter" data-key="${i}"><span class="glyph">${data.icon}　${data.title}</span><b>${desc}</b></button>`;
     }).join('');
     const stats=Object.entries(Core.ATTR).map(([k,v])=>`${v} ${run.stats[k]}`).join(' · ');
     const effects=Core.BOONS.filter(b=>run.boons[b.id]).map(b=>`<span class="pill">${b.name}${run.boons[b.id]>1?` ×${run.boons[b.id]}`:''}</span>`).join(' ');
     return `${runHeader(run)}<div class="zone-banner" data-zone="${zone.id}"><h2>${zone.name}</h2></div><div class="pad stack"><div class="between"><h2>选择路线</h2><span class="small"><span class="bad">生命 ${Math.ceil(run.hp)} / ${run.maxHP}</span></span></div>
       <div class="${run.options.length===1?'stack':'two'}">${options}</div>
-      <div class="panel stack"><div class="between"><h3>本局装备</h3><span class="small muted">闪避 ${Math.round(Core.dodge(run)*100)}%</span></div>${weapons(run.weapon,'run-weapon',run.stats,run.kit)}<p class="rules">${stats}</p>${effects?`<div class="flexline">${effects}</div>`:''}</div>${castingLoadout(run.spells,run.stats)}
+      <div class="panel stack"><div class="between"><h3>装备</h3><span class="small muted">闪避 ${Math.round(Core.dodge(run)*100)}%</span></div>${weapons(run.weapon,'run',run.stats,run.kit)}${weaponProfile(Core.weapon(run.weapon),run,true)}<p class="rules">${stats}</p>${effects?`<div class="flexline">${effects}</div>`:''}</div>${equipmentPanel(run)}${castingLoadout(run.spells,run.stats)}
+      ${run.companion?`<p class="rules">随行　${Core.follower(run.companion.id).name} · 等级 ${run.companion.level}</p>`:''}
       ${retreat()}</div>`;
   }
   function meters(key,label){return `<div class="meter-row"><span>${label}</span><div class="meter ${key}"><span id="${key}-bar"></span></div><output id="${key}-value"></output></div>`;}
   function combat(run){
     const e=run.room.enemy;
-    return `${runHeader(run)}<div class="fight-hud">${meters('red','生命')}${meters('bluebar','蓝条')}${meters('enemy','敌人')}</div>
+    return `${runHeader(run)}<div class="fight-hud">${meters('red','生命')}${meters('bluebar','专注')}${meters('enemy','敌人')}</div>
       <div class="scene" data-zone="${region(run.floor).id}"><canvas id="fight-art" width="268" height="138" aria-hidden="true"></canvas><div class="enemy-head between"><b>${e.name}</b><output id="enemy-phase"></output></div><div class="battle-status" id="battle-status"></div>
       <div class="pause-card" id="pause-card" ${paused?'':'hidden'}><div class="panel"><h2>战斗已暂停</h2><button type="button" class="btn primary" data-action="pause">继续战斗</button></div></div></div>
-      <div class="fight-keys"><div class="skills">${Core.SKILLS.map((s,i)=>`<button type="button" class="skill" id="skill-${s.id}" data-action="cast" data-key="${s.id}"><strong>${s.label}</strong><small>${Core.move(run,s).name}</small><small id="cost-${s.id}">${Core.cost(run,s)} 蓝 · 键位 ${i+1}</small></button>`).join('')}</div></div>
+      <div class="fight-keys"><div class="skills">${Core.SKILLS.map((s,i)=>`<button type="button" class="skill" id="skill-${s.id}" data-action="cast" data-key="${s.id}"><strong>${Core.move(run,s).tool?'忍具':s.label}</strong><small>${Core.move(run,s).name}</small><small id="cost-${s.id}">${Core.cost(run,s)} FP · ${i+1} 键</small></button>`).join('')}</div></div>
       <div class="between log"><p id="battle-log"></p><button type="button" class="textbtn" data-action="pause" id="pause-toggle">${paused?'继续':'暂停'}</button></div>`;
   }
   function boonOptions(run,shop){
@@ -736,25 +1125,25 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   function chamber(run){
     let body;
     if(run.stage==='loot') body=`<h2>选择战利品</h2><p class="rules">这项效果持续到本局结束。</p>${boonOptions(run,false)}${run.offer.length?'':'<button type="button" class="btn primary block" data-action="next">继续爬塔</button>'}`;
-    else if(run.stage==='rest') body=`<h2>废灯庇护所</h2><p class="rules">回复 ${Math.ceil(run.maxHP*.42)} 生命，最多回到满血。当前 ${Math.ceil(run.hp)} / ${run.maxHP}。</p><button type="button" class="btn primary block" data-action="rest">休整并继续</button>`;
-    else if(run.stage==='shop') body=`<h2>游商</h2><p class="rules">本次停留可购买一项词条，再继续登塔。</p>${boonOptions(run,true)}<button type="button" class="btn quiet block" data-action="next">离开游商</button>`;
+    else if(run.stage==='rest') body=`<h2>篝火</h2><p class="rules">恢复 ${Core.recovery(run,Math.ceil(run.maxHP*.42))} 生命，最多回到满血。当前 ${Math.ceil(run.hp)} / ${run.maxHP}。</p><button type="button" class="btn primary block" data-action="rest">休息并继续</button>`;
+    else if(run.stage==='shop') body=`<h2>流浪商人</h2><p class="rules">本次停留可购买一项词条，再继续登塔。</p>${boonOptions(run,true)}<button type="button" class="btn quiet block" data-action="next">离开商人</button>`;
     else body=`<h2>火盆里的金币</h2><p class="rules">捡起火盆边的散钱，或伸手越过滚烫的炉沿去够更深处的一袋金币。</p><button type="button" class="choice" data-action="event" data-key="safe"><b>捡起散钱</b><small>获得 ${8+run.floor*2} 金币。</small></button><button type="button" class="choice" data-action="event" data-key="risk" ${run.hp<=Math.ceil(run.maxHP*.16)?'disabled':''}><b>探入炉中</b><small>失去 ${Math.ceil(run.maxHP*.16)} 生命，获得 ${25+run.floor*4} 金币。</small></button>`;
     return `${runHeader(run)}<div class="pad stack">${body}</div>`;
   }
   function summary(run){
     const title={win:'烬冠已熄',loss:'倒在高塔',retreat:'带着金币撤离'}[run.outcome];
     const names=run.bosses.map(id=>BOSSES.find(b=>b.id===id)?.name).filter(Boolean).join('、');
-    return `<section class="hero" data-zone="${region(run.floor).id}"><div><span class="cap">本局结算</span><h1>${title}</h1><p>获得 ${gold(run.gold)} 金币，已存入铁匠铺。</p></div></section><div class="pad stack"><div class="stats-grid"><div class="stat"><b>${run.cleared} / 10</b><span>本局通过</span></div><div class="stat"><b>${save.best} / 10</b><span>最高纪录</span></div><div class="stat"><b>${save.wins}</b><span>累计通关</span></div></div>
-      ${names?`<p class="panel small">击败首领　${names}</p>`:''}<button class="btn primary block" type="button" data-action="after" data-key="forge">前往铁匠铺</button><button class="btn quiet block" type="button" data-action="after" data-key="tower">准备下一局</button></div>`;
+    return `<section class="hero" data-zone="${region(run.floor).id}"><div><span class="cap">本局结算</span><h1>${title}</h1><p>带回 ${gold(run.gold)} 金币${run.material?`与 ${run.material} 魂晶`:''}。</p></div></section><div class="pad stack"><div class="stats-grid"><div class="stat"><b>${run.cleared} / 10</b><span>本局通过</span></div><div class="stat"><b>${Core.heatScore(run.heat)}</b><span>本局热度</span></div><div class="stat"><b>${save.bestHeat}</b><span>最高通关热度</span></div></div>
+      ${run.outcome==='win'&&save.wins===1?'<p class="panel small gold">热度挑战已解锁。下次出征前可以选择挑战条件。</p>':''}${names?`<p class="panel small">击败首领　${names}</p>`:''}<button class="btn primary block" type="button" data-action="after" data-key="forge">前往强化武器</button><button class="btn quiet block" type="button" data-action="after" data-key="tower">准备下一局</button></div>`;
   }
   function render(){
     const active=document.activeElement;
     const focus=active&&view.contains(active)?[active.dataset.action,active.dataset.key]:null;
-    const showLoadout=Boolean($('.loadout[open]'));
+    const openSections=new Set([...view.querySelectorAll('.loadout[open]')].map(details=>details.dataset.section));
     header();
     const run=save.run;
-    view.innerHTML=tab==='forge'?forge():tab==='book'?book():!run?home():run.stage==='route'?route(run):run.stage==='combat'?combat(run):run.stage==='summary'?summary(run):chamber(run);
-    if(showLoadout&&$('.loadout')) $('.loadout').open=true;
+    view.innerHTML=tab==='forge'?forge():tab==='book'?book():tab==='allies'?allies():!run?home():run.stage==='route'?route(run):run.stage==='combat'?combat(run):run.stage==='summary'?summary(run):chamber(run);
+    for(const details of view.querySelectorAll('.loadout')) details.open=openSections.has(details.dataset.section);
     const crest=$('#crest');if(crest) Art.crest(crest,Core.weapon(forgeWeapon));
     if(tab==='tower'&&run?.stage==='combat') drawCombat();
     if(focus?.[0]){
@@ -772,17 +1161,18 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const run=save.run, b=run?.battle, canvas=$('#fight-art');
     if(!b||!canvas) return;
     const enemy=run.room.enemy, pattern=Core.PATTERNS[enemy.pattern];
-    Art.draw(canvas,enemy,b.t,{...b.fx,ward:b.ward>0,tell:b.wind>0},paused,{uColor:Core.weapon(run.weapon).color,mote:region(run.floor).mote});
+    Art.draw(canvas,enemy,b.t,{...b.fx,ward:b.ward>0,tell:b.wind>0,allyShield:b.allyShield},paused,{weapon:Core.weapon(run.weapon),armor:Core.armorFor(run),offhand:Core.offhandFor(run),ally:Core.follower(run.companion?.id),mote:region(run.floor).mote});
     meter('red',run.hp,run.maxHP);meter('bluebar',run.fp,run.maxFP);meter('enemy',b.hp,b.maxHP);
     setText($('#enemy-phase'),enemy.boss?`第 ${b.phase} 阶段`:Core.ROOMS[run.room.kind].title);
-    setText($('#battle-status'),b.wind>0?`蓄势 · ${pattern.label}`:b.burn>0?'余焰灼烧':b.prayerGuard>0?'旋杖护身':'');
+    const ally=Core.follower(run.companion?.id);
+    setText($('#battle-status'),b.wind>0?`蓄势 · ${pattern.label}`:b.burn>0?'余焰灼烧':b.allyShield>0?`随从护盾 ${b.allyShield}`:b.prayerGuard>0?'防御架势':ally?`随从 · ${ally.name}`:'');
     setText($('#battle-log'),b.log);
     $('#pause-card').hidden=!paused;setText($('#pause-toggle'),paused?'继续':'暂停');
     for(const [i,s] of Core.SKILLS.entries()){
       const cost=Core.cost(run,s), cd=b.cool[s.id];
       const el=$(`#skill-${s.id}`);
       el.disabled=paused||cd>0||run.fp<cost;
-      setText($(`#cost-${s.id}`),cd>0?`${cost} 蓝 · ${cd.toFixed(1)} 秒`:`${cost} 蓝 · 键位 ${i+1}`);
+      setText($(`#cost-${s.id}`),cd>0?`${cost} FP · ${cd.toFixed(1)} 秒`:`${cost} FP · ${i+1} 键`);
     }
   }
   function finalize(kind){
@@ -819,10 +1209,17 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       case 'sound':save.sound=!save.sound;chime('start');persist();header();return;
       case 'book-group':bookGroup=key;render();return;
       case 'book-filter':onlyDefeated=!onlyDefeated;render();return;
-      case 'home-weapon':save.chosen=key;break;
       case 'stat-plus':if(Core.allocated(save)<4) save.draft[key]++;break;
       case 'stat-minus':if(save.draft[key]>0) save.draft[key]--;break;
-      case 'forge-weapon':forgeWeapon=key;forgeResult=null;render();return;
+      case 'heat-more':if(!Core.changeHeat(save,key,1)) return;break;
+      case 'heat-less':if(!Core.changeHeat(save,key,-1)) return;break;
+      case 'ally-select':if(save.followers[key]) save.companion=key;break;
+      case 'ally-bench':save.companion=null;break;
+      case 'ally-train':{
+        const result=Core.trainFollower(save,key);
+        if(!result) return;
+        allyResult={...result,id:key};chime(result.success?'success':'fail');break;
+      }
       case 'charm':if(save.charms.includes(key)){save.focus=key;forgeResult=null;}break;
       case 'hammer':{
         forgeResult=Core.hammer(save,forgeWeapon);
@@ -840,7 +1237,6 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
         if(!fresh) return;
         save.run=fresh;paused=false;retreatConfirm=false;chime('start');window.scrollTo(0,0);break;
       }
-      case 'run-weapon':if(run?.stage==='route'&&Core.canEquip(Core.weapon(key),run.stats)) run.weapon=key;break;
       case 'enter':
         if(!run||!Core.enter(run,Number(key))) return;
         if(run.room.enemy?.boss&&!save.seen.includes(run.room.enemy.id)) save.seen.push(run.room.enemy.id);
@@ -857,7 +1253,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
         run.gold-=price;walk();break;
       }
       case 'next':if(run?.stage==='shop'||run?.stage==='loot'&&!run.offer.length) walk();else return;break;
-      case 'rest':if(run?.stage!=='rest') return;run.hp=Math.min(run.maxHP,run.hp+Math.ceil(run.maxHP*.42));walk();break;
+      case 'rest':if(run?.stage!=='rest') return;Core.heal(run,Math.ceil(run.maxHP*.42));walk();break;
       case 'event':{
         if(run?.stage!=='event') return;
         if(key==='risk'){
@@ -879,16 +1275,32 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     if(button&&!button.disabled&&button.getAttribute('aria-disabled')!=='true') takeAction(button.dataset.action,button.dataset.key);
   });
   document.addEventListener('change',event=>{
-    const select=event.target.closest('select[data-cast-type]');
+    const select=event.target.closest('select');
     const run=save.run;
-    if(!select||tab!=='tower'||run&&run.stage!=='route') return;
-    const type=select.dataset.castType;
-    const values=run?run.spells:save.spells;
-    const normalized=Core.normalizeSpells({...values,[type]:select.value},run?run.stats:Core.startingStats(save));
-    if(run) run.spells=normalized;
-    else save.spells=normalized;
+    if(!select) return;
+    const {weaponSlot,gearSlot,castType}=select.dataset;
+    const value=select.value;
+    if(weaponSlot==='forge'&&tab==='forge'){
+      forgeWeapon=Core.weapon(value).id;forgeResult=null;
+      render();$('#main-weapon').focus({preventScroll:true});return;
+    }
+    if(tab!=='tower'||run&&run.stage!=='route') return;
+    const stats=run?run.stats:Core.startingStats(save);
+    const build=run||save;
+    if(weaponSlot){
+      const item=Core.weapon(value);
+      if(run){if(!Core.canEquip(item,stats)) return;run.weapon=item.id;}
+      else save.chosen=item.id;
+    }else if(gearSlot){
+      const item=gearSlot==='armor'?Core.armor(value):Core.offhand(value);
+      if(!Core.canEquip(item,stats)) return;
+      build[gearSlot]=item.id;
+    }else if(castType){
+      build.spells=Core.normalizeSpells({...build.spells,[castType]:value},stats);
+    }else return;
+    const id=select.id;
     persist();render();
-    $(`#loadout-${type}`).focus({preventScroll:true});
+    document.getElementById(id)?.focus({preventScroll:true});
   });
   document.addEventListener('keydown',event=>{
     if(event.repeat||event.altKey||event.ctrlKey||event.metaKey||tab!=='tower'||save.run?.stage!=='combat') return;
