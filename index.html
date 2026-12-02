@@ -22,6 +22,10 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
 .booklist{display:grid;gap:6px}.bookrow{display:grid;grid-template-columns:40px 1fr auto;gap:8px;align-items:center;padding:6px 8px;border:1px solid #343225;background:#1b1c15}.bookrow img{width:40px;height:40px;image-rendering:pixelated}.bookrow b{font-size:.9rem}.bookrow p{color:var(--muted);font-size:.76rem}.save-note{padding:0 16px;color:#e5af8a;font-size:.83rem}.save-note:empty{display:none}
 .loadout summary{cursor:pointer;touch-action:manipulation;color:var(--gold)}.loadout summary span{margin-left:5px}.loadout[open] summary{margin-bottom:10px}.casting-item{display:grid;gap:4px;min-width:0}.casting-item select{width:100%;min-width:0;min-height:40px;border:1px solid #61513a;border-radius:2px;background:#242319;color:var(--ink);padding:5px 8px;font:inherit}.casting-item select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .gear-profile{border-left:2px solid #66503a;background:#181812;padding:7px 9px;display:grid;gap:2px}.gear-profile .gold{margin-top:3px}.heat-panel,.heat-locked{border-color:#63422f;background:#211a14}.heat-panel summary,.heat-label{color:#e19c72}.heat-label{margin-top:6px}.heat-rule{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-top:1px solid #4e392b;padding-top:8px}.heat-rule b{font-size:.88rem;color:#ebc3a1}.heat-rule strong{min-width:23px;text-align:center;font-size:.8rem}.ally-card{display:grid;gap:7px}.ally-card.ally-active{border-color:#99754b;background:#25221a}.ally-head{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center}.ally-head h2{font-size:1.15rem}.ally-head img{image-rendering:pixelated;border:1px solid #514635;background:#141611}.ally-card .two button{font-size:.85rem;padding-inline:5px}
+.floor-caption{margin-top:6px}.floor-caption .heat-label{margin:0}
+.gear-look{display:grid;grid-template-columns:minmax(105px,1fr) 1fr;gap:8px;align-items:center}.gear-look canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid #494132;background:linear-gradient(0deg,#191913,#25271e)}
+.book-preview{width:100%;text-align:left;min-height:51px}.book-preview:hover{border-color:#896b47;background:#28241a}.book-trait{display:block;color:var(--muted);font-size:.76rem}.book-preview b,.enemy-head b{font-size:.82rem;font-family:inherit;color:#e8d8bc}.boss-display-art{display:grid;place-items:center;border:1px solid #544630;min-height:210px;background:radial-gradient(ellipse at 50% 70%,#484436 0%,#1d221d 47%,#121610 87%)}.boss-display-art img{display:block;width:min(100%,264px);height:auto;object-fit:contain;image-rendering:pixelated}.boss-dialog #boss-display-name{font:650 .88rem/1.4 system-ui,sans-serif;color:var(--muted)}.boss-reference{padding:10px 0 0;border-top:1px solid var(--line);display:grid;gap:3px}.boss-reference a{font-family:Georgia,serif;font-size:1.48rem;line-height:1.19;overflow-wrap:anywhere;color:var(--gold)}
+.sound-dialog{color:var(--ink);border:1px solid #8a6846;border-radius:3px;width:min(440px,calc(100% - 24px));max-height:calc(100dvh - 28px);padding:15px;background:#1b1c16;box-shadow:0 15px 55px #000b;overflow:auto}.sound-dialog[open]{display:grid;gap:11px}.sound-dialog::backdrop{background:#080906bf}.sound-dialog h2{font-size:1.35rem;color:var(--gold)}.sound-options{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;padding:9px;background:#151611;border:1px solid #4d4030;font-size:.88rem}.sound-options input{accent-color:#daa466}.sound-volume{grid-column:1 / -1;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px}.sound-volume input{width:100%;grid-column:1 / -1}.sound-volume output{color:var(--gold);font-variant-numeric:tabular-nums}.sound-track{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 8px;background:#201f17;border:1px solid #4a4030;padding:8px}.sound-track b{font-size:.86rem;color:#e6d2a8}.sound-track-actions{display:flex;align-items:center;gap:2px}.sound-track-actions .textbtn{font-size:.75rem;padding:4px}.import-track{display:inline-grid;place-items:center;position:relative;min-height:36px;padding:3px 7px;font-size:.8rem;cursor:pointer}.import-track:focus-within{outline:2px solid var(--gold);outline-offset:2px}.import-track input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}#music-notice:empty{display:none}#music-credits{padding-left:22px;font-size:.8rem;color:var(--muted)}#music-credits a{color:var(--gold)}
 [data-zone=well]{--art:var(--art-well);--zone-border:#465e65;--zone-light:#bbd8de}[data-zone=moor]{--art:var(--art-moor);--zone-border:#7d4934;--zone-light:#f4b088}[data-zone=choir]{--art:var(--art-choir);--zone-border:#816d41;--zone-light:#f2d599}.scene[data-zone]{border-color:var(--zone-border,#624e35)}.zone-banner{display:flex;align-items:flex-end;min-height:106px;padding:9px 16px;isolation:isolate;position:relative;background:#202118 var(--art) center 43%/cover;border-bottom:1px solid var(--zone-border,#624e35);image-rendering:pixelated}.zone-banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0a0a08e6,transparent 66%)}.zone-banner h2{font-size:1.24rem;letter-spacing:.09em;color:var(--zone-light,#eec990);text-shadow:1px 2px #0c100e}
 @media(max-width:380px){.pad{padding:12px}.brand{letter-spacing:.06em}.masthead{padding-inline:11px}.hero{height:clamp(185px,27vh,242px)}.weapon b{font-size:.78rem}.attribute{padding-inline:4px}.attr-controls{gap:3px}.step{min-width:27px}.route-card{padding-inline:7px}.route-card b{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
@@ -31,7 +35,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   <div class="shell">
     <header class="masthead">
       <div class="brand"><span class="sigil" aria-hidden="true">✦</span><strong>烬冠之塔</strong></div>
-      <div class="mast-actions"><span class="purse"><span class="coin" aria-hidden="true"></span><b id="bank">0</b> 金币</span><button type="button" class="iconbtn" id="audio" data-action="sound" aria-label="开启音效" aria-pressed="false">♫</button></div>
+      <div class="mast-actions"><span class="purse"><span class="coin" aria-hidden="true"></span><b id="bank">0</b> 金币</span><button type="button" class="iconbtn" id="audio" data-action="audio-settings" aria-label="配乐与音效" aria-haspopup="dialog" aria-controls="sound-dialog">♫</button></div>
     </header>
     <nav class="tabs" aria-label="主菜单">
       <button type="button" data-action="tab" data-key="tower" aria-current="page"><span aria-hidden="true">▥</span> 爬塔</button>
@@ -42,6 +46,27 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     <main id="view"></main>
     <div id="save-note" class="save-note" role="status"></div>
   </div>
+  <audio id="bgm-player" preload="none" loop></audio>
+  <dialog id="sound-dialog" class="sound-dialog" aria-labelledby="sound-title">
+    <div class="between"><h2 id="sound-title">配乐与音效</h2><form method="dialog"><button class="iconbtn" aria-label="关闭音频设置" type="submit">×</button></form></div>
+    <div class="sound-options">
+      <label><input id="music-enabled" type="checkbox"> 背景配乐</label>
+      <label><input id="effects-enabled" type="checkbox"> 操作音效</label>
+      <label class="sound-volume" for="music-volume">配乐音量 <output id="music-value"></output><input id="music-volume" type="range" min="0" max="100" step="1"></label>
+    </div>
+    <p class="small gold" id="music-now"></p>
+    <p class="rules">为每个场景选用本地曲目。文件保存在这个浏览器中。</p>
+    <div id="music-slots" class="stack"></div>
+    <p class="small bad" id="music-notice" role="status"></p>
+    <details class="loadout"><summary>音乐来源与许可</summary><ul id="music-credits"></ul></details>
+  </dialog>
+  <dialog id="boss-dialog" class="sound-dialog boss-dialog" aria-labelledby="boss-display-name">
+    <div class="between"><h2 id="boss-display-name"></h2><form method="dialog"><button class="iconbtn" aria-label="关闭首领详情" type="submit">×</button></form></div>
+    <div class="boss-display-art"><img id="boss-display-image" alt="" width="264" height="264"></div>
+    <p class="gold small" id="boss-display-role"></p>
+    <p class="rules" id="boss-display-trait"></p>
+    <div class="boss-reference"><span class="rules">参考出处 ·《艾尔登法环》</span><a id="boss-reference-link" target="_blank" rel="noopener noreferrer" lang="en"></a></div>
+  </dialog>
   <script>
   const BOSSES = [
   { id: 'b01', group: 'base', name: '盲钟守门人', tier: 1, form: 'wraith', color: '#b38c64', pattern: 'cleave', trait: '扶住长柄后蓄力重击' },
@@ -105,6 +130,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   { id: 'd42', group: 'dlc', name: '雨蚀王座', tier: 2, form: 'hulk', color: '#b7a27c', pattern: 'cleave', trait: '王座倾身时准备强力重击' },
 ];
 
+  const BOSS_REFERENCES = {"b01": "Margit, the Fell Omen", "b02": "Godrick the Grafted", "b03": "Red Wolf of Radagon", "b04": "Rennala, Queen of the Full Moon", "b05": "Starscourge Radahn", "b06": "God-Devouring Serpent / Rykard, Lord of Blasphemy", "b07": "Mohg, Lord of Blood", "b08": "Draconic Tree Sentinel, Leyndell entrance", "b09": "Godfrey, First Elden Lord, Golden Shade", "b10": "Morgott, the Omen King", "b11": "Fire Giant", "b12": "Godskin Duo", "b13": "Beast Clergyman / Maliketh, the Black Blade", "b14": "Sir Gideon Ofnir", "b15": "Godfrey, First Elden Lord / Hoarah Loux", "b16": "Radagon of the Golden Order / Elden Beast", "d01": "Divine Beast Dancing Lion, Belurat", "d02": "Rellana, Twin Moon Knight", "d03": "Ancient Dragon-Man, Dragon’s Pit", "d04": "Chief Bloodfiend", "d05": "Death Knight, Fog Rift Catacombs", "d06": "Demi-Human Swordmaster Onze", "d07": "Ghostflame Dragon, Gravesite Plain", "d08": "Knight of the Solitary Gaol", "d09": "Black Knight Garrew", "d10": "Putrescent Knight", "d11": "Dancer of Ranah", "d12": "Death Rite Bird", "d13": "Demi-Human Queen Marigga", "d14": "Ghostflame Dragon, Cerulean Coast", "d15": "Lamenter", "d16": "Golden Hippopotamus", "d17": "Black Knight Edredd", "d18": "Curseblade Labirith", "d19": "Commander Gaius", "d20": "Count Ymir, Mother of Fingers", "d21": "Fallingstar Beast", "d22": "Ghostflame Dragon, Scadu Altus", "d23": "Messmer the Impaler / Base Serpent Messmer", "d24": "Metyr, Mother of Fingers", "d25": "Rakshasa", "d26": "Ralva the Great Red Bear", "d27": "Scadutree Avatar", "d28": "Tree Sentinel (Shield)", "d29": "Tree Sentinel (Torch)", "d30": "Divine Beast Dancing Lion, Ancient Ruins of Rauh", "d31": "Romina, Saint of the Bud", "d32": "Death Knight, Scorpion River Catacombs", "d33": "Red Bear", "d34": "Rugalea the Great Red Bear", "d35": "Midra, Lord of Frenzied Flame", "d36": "Jori, Elder Inquisitor", "d37": "Jagged Peak Drake, foothills", "d38": "Jagged Peak Drake encounter, Jagged Peak", "d39": "Ancient Dragon Senessax", "d40": "Bayle the Dread", "d41": "Miquellan Loyalists", "d42": "Promised Consort Radahn / Radahn, Consort of Miquella"};
   const Arsenal = {
   weapons: [
     {
@@ -203,6 +229,30 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       base: 11, interval: 1.01, power: 1.85, weight: 8, cost: 10, cd: 4.2, color: '#9cb5ce',
       desc: '射线穿透护盾，施放后立即返还 3 FP。',
     },
+    {
+      id: 'frostgreat', name: '霜钢巨剑', family: '失色武器', shape: 'greatblade', art: '霜脊剑波', kind: 'frost', somber: true,
+      req: { str: 15, int: 11 }, scaling: { str: .86, int: .49 },
+      base: 18, interval: 1.38, power: 2.25, weight: 16, cost: 14, cd: 5.3, color: '#a8dcea',
+      desc: '挥出沿地面推进的冰锋，使敌人的出手与蓄势短暂变慢。',
+    },
+    {
+      id: 'bloodkatana', name: '血纹长刀', family: '失色武器', shape: 'katana', art: '血弧二段斩', kind: 'blood', somber: true,
+      req: { str: 11, dex: 15 }, scaling: { str: .19, dex: .87 },
+      base: 12, interval: .97, power: 1.95, weight: 9, cost: 13, cd: 5, color: '#e77e87',
+      desc: '快速拔刀挥出两道血弧，连斩累计出血。',
+    },
+    {
+      id: 'thunderspear', name: '雷纹战枪', family: '失色武器', shape: 'spear', art: '引雷贯刺', kind: 'tempest', somber: true,
+      req: { str: 12, fai: 14 }, scaling: { str: .51, fai: .71 },
+      base: 14, interval: 1.13, power: 2.27, weight: 12, cost: 15, cd: 5.5, color: '#efe59b',
+      desc: '锋尖引下雷电，穿盾并打断蓄势中的敌人。',
+    },
+    {
+      id: 'cinderstaff', name: '灰焰古杖', family: '失色武器', shape: 'staff', art: '灰焰旋涡', kind: 'cinder', somber: true,
+      req: { int: 13, fai: 13 }, scaling: { int: .65, fai: .67 },
+      base: 11, interval: 1.04, power: 2.12, weight: 8, cost: 15, cd: 5.5, color: '#f2a472',
+      desc: '聚起一圈灰焰并在敌人脚下引爆，造成持续灼烧。',
+    },
   ],
   armor: [
     { id: 'cloth', name: '布衣', req: {}, weight: 8, defense: 0, arcane: 0, color: '#876753', desc: '轻便的旧布衣，适合控制装备重量。' },
@@ -234,8 +284,20 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   ],
 };
 
+  const ART_ATLAS = {"cell":144,"image":"art/actors.webp","sprites":{"b08":[0,0],"b10":[144,0],"b13":[288,0],"d02":[432,0],"d05":[576,0],"d08":[720,0],"d09":[864,0],"d17":[1008,0],"d28":[1152,0],"d29":[1296,0],"d32":[1440,0],"mob-knight":[0,144],"b02":[144,144],"b09":[288,144],"b11":[432,144],"b16":[576,144],"d04":[720,144],"d16":[864,144],"d21":[1008,144],"d27":[1152,144],"d39":[1296,144],"d42":[1440,144],"mob-hulk":[0,288],"mob-brute":[144,288],"b03":[288,288],"d01":[432,288],"d12":[576,288],"d26":[720,288],"d30":[864,288],"d34":[1008,288],"d40":[1152,288],"mob-beast":[1296,288],"b06":[1440,288],"d07":[0,432],"d14":[144,432],"d22":[288,432],"d37":[432,432],"d38":[576,432],"mob-wyrm":[720,432],"b01":[864,432],"d06":[1008,432],"d11":[1152,432],"d15":[1296,432],"d18":[1440,432],"d24":[0,576],"mob-wraith":[144,576],"b04":[288,576],"b14":[432,576],"d10":[576,576],"d20":[720,576],"d35":[864,576],"mob-sage":[1008,576],"b05":[1152,576],"b15":[1296,576],"d03":[1440,576],"d19":[0,720],"d25":[144,720],"d33":[288,720],"b07":[432,720],"b12":[576,720],"d13":[720,720],"d23":[864,720],"d31":[1008,720],"d36":[1152,720],"d41":[1296,720],"mob-sect":[1440,720],"hero-cloth":[0,864],"hero-leather":[144,864],"hero-vestment":[288,864],"hero-mail":[432,864],"hero-plate":[576,864],"sword":[720,864],"pilgrim":[864,864],"scout":[1008,864],"scholar":[1152,864],"guardian":[1296,864],"heir":[1440,864],"item-blade":[0,1008],"item-dagger":[144,1008],"item-curved":[288,1008],"item-katana":[432,1008],"item-hammer":[576,1008],"item-greatblade":[720,1008],"item-axe":[864,1008],"item-mace":[1008,1008],"item-shortspear":[1152,1008],"item-longspear":[1296,1008],"item-halberd":[1440,1008],"item-longbow":[0,1152],"item-staff":[144,1152],"item-seal":[288,1152],"item-pyre":[432,1152],"item-channelstaff":[576,1152],"item-frostgreat":[720,1152],"item-bloodkatana":[864,1152],"item-thunderspear":[1008,1152],"item-cinderstaff":[1152,1152],"item-buckler":[1296,1152],"item-kite":[1440,1152],"item-tower":[0,1296],"item-shuriken":[144,1296],"item-foldaxe":[288,1296],"item-firetube":[432,1296]}};
   const Art = (() => {
   const sprites = new Map();
+  const atlas=new Image();
+  const ready=new Promise(resolve=>{
+    atlas.onload=()=>resolve(true);atlas.onerror=()=>resolve(false);atlas.src=ART_ATLAS.image;
+  });
+  function tile(ctx,id,x,y,size){
+    const position=ART_ATLAS.sprites[id];
+    if(!atlas.complete||atlas.naturalWidth===0||!position) return false;
+    const [sx,sy]=position, cell=ART_ATLAS.cell;
+    ctx.drawImage(atlas,sx,sy,cell,cell,x,y,size,size);
+    return true;
+  }
   const particles = Array.from({length:18},(_,i)=>({x:(i*79+31)%268,y:(i*37)%129,s:i%5===0?2:1}));
   function mix(hex, ratio){
     const n = Number.parseInt(hex.slice(1),16);
@@ -344,8 +406,124 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       default:rect(metal,-2,-13,4,17);rect(light,-1,-15,2,15);rect('#caa26f',-5,3,10,2);
     }
   }
+  function artPose(art, reducedMotion){
+    if(!art||art.life<=0||reducedMotion) return {x:0,y:0,turn:0};
+    const p=1-art.life/art.duration;
+    const lunge=Math.sin(Math.PI*p);
+    switch(art.kind){
+      case 'slam':case 'overhead':return {x:Math.round(23*lunge),y:-Math.round(27*Math.sin(Math.PI*Math.min(1,p*1.45))),turn:-1.1+2.7*p};
+      case 'draw':case 'blood':return {x:Math.round(p<.22?-16*p:32*lunge),y:1,turn:-1.6+2.6*p};
+      case 'thrust':case 'poke':case 'lunge':case 'tempest':return {x:Math.round((art.kind==='poke'?17:32)*lunge),y:0,turn:.7*lunge};
+      case 'spin':case 'paired':case 'parry':return {x:Math.round(12*lunge),y:0,turn:Math.sin(p*Math.PI*2)*1.2};
+      case 'shieldbreak':case 'hatchet':return {x:Math.round(17*lunge),y:-Math.round(8*lunge),turn:-.8+2*p};
+      case 'jab':return {x:Math.round(14*lunge),y:0,turn:.54*lunge};
+      case 'frost':return {x:Math.round(13*lunge),y:0,turn:-.85+1.8*p};
+      case 'brace':return {x:-Math.round(5*lunge),y:Math.round(4*lunge),turn:-.45*lunge};
+      default:return {x:0,y:0,turn:-.45*lunge};
+    }
+  }
+  function drawArt(ctx,art,px,ex,ground){
+    if(!art||art.life<=0) return;
+    const p=1-art.life/art.duration;
+    const color=art.color, light='#fff0c8';
+    const y=ground-27;
+    const target=ex-10;
+    const rect=(x,y,w,h,c=color)=>{ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),w,h);};
+    const line=(points,width=2,c=color)=>{
+      ctx.strokeStyle=c;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(...points[0]);
+      for(const point of points.slice(1)) ctx.lineTo(...point);
+      ctx.stroke();
+    };
+    const arc=(x,y,rx,ry,rotate,start,end,width=2,c=color)=>{
+      ctx.strokeStyle=c;ctx.lineWidth=width;ctx.beginPath();ctx.ellipse(x,y,rx,ry,rotate,start,end);ctx.stroke();
+    };
+    const burst=(x,y,count,rise,c=color)=>{
+      for(let i=0;i<count;i++){
+        const a=i*2.39996,r=6+rise*(.38+(i%5)*.16);
+        rect(x+Math.cos(a)*r,y+Math.sin(a)*r,1+i%3,1+(i%4===0?1:0),i%5===0?light:c);
+      }
+    };
+    const flight=Math.min(1,Math.max(0,(p-.16)/.56));
+    const x=px+14+(target-px-14)*flight;
+    ctx.save();ctx.globalAlpha=p>.77?Math.max(0,(1-p)/.23):1;
+    switch(art.kind){
+      case 'thrust':case 'jab':case 'poke':case 'lunge':{
+        const broad=art.kind==='lunge'?30:art.kind==='jab'?11:art.kind==='poke'?17:23;
+        const tip=y+(art.kind==='jab'?8:art.kind==='poke'?-4:0);
+        line([[x-broad,tip+1],[x,tip-2],[x+broad*.25,tip]],art.kind==='lunge'?4:2);
+        line([[x-broad*.75,tip],[x+2,tip-1]],1,light);
+        if(p>.44) burst(target,tip,art.kind==='jab'?4:8,20*p);
+        break;
+      }
+      case 'paired':case 'draw':case 'overhead':case 'spin':case 'blood':{
+        const blood=art.kind==='blood', wide=art.kind==='spin'||art.kind==='overhead';
+        const center=px+(target-px)*Math.min(1,.36+p*.75);
+        arc(center,y-3,wide?34:23,wide?15:11,art.kind==='overhead'?-1:.28,-.1-p*2.1,1.15,wide?5:3,blood?'#bd334f':color);
+        arc(center,y-5,wide?35:24,wide?16:12,art.kind==='overhead'?-1:.28,-.1-p*2.1,.87,1,blood?'#ffb3bd':light);
+        if((art.kind==='paired'||art.kind==='spin'||blood)&&p>.30) arc(center+7,y+5,wide?30:23,11,-.3,2.2,5.8,3,blood?'#e75774':color);
+        if(art.kind==='draw'&&p<.32) rect(px+6,y,9,2,light);
+        if(p>.42) burst(target,y+3,blood?17:8,p*21,blood?'#d75169':color);
+        break;
+      }
+      case 'slam':case 'shieldbreak':case 'hatchet':{
+        const impact=art.kind==='slam'?ground-5:y;
+        line([[x-15,y-17],[x-4,y-13],[x+6,impact],[x+17,impact+6]],art.kind==='slam'?5:4);
+        if(p>.37){line([[target-21,impact+7],[target-9,impact+3],[target,impact+8],[target+16,impact+5]],2,light);burst(target,impact,art.kind==='shieldbreak'?14:10,27*p);}
+        break;
+      }
+      case 'brace':case 'parry':case 'sanctity':{
+        const r=11+20*p;
+        arc(px,y,r,r*.82,0,0,Math.PI*2,3,art.kind==='parry'?'#b0d5e8':color);
+        if(art.kind==='sanctity'){line([[px,y-22],[px,y+11]],2,light);line([[px-9,y-8],[px+9,y-8]],2,light);}
+        if(art.kind==='parry') arc(px+5,y+5,r+5,r*.47,-.58,0,5.8,2,light);
+        burst(px,y,9,r*.68);
+        break;
+      }
+      case 'arrow':case 'shuriken':case 'beam':{
+        if(art.kind==='beam'){line([[px+9,y],[x,y-8],[target,y-6]],5,'#668ed1');line([[px+9,y],[x,y-8],[target,y-6]],2,'#d2e6ff');}
+        else if(art.kind==='arrow'){line([[x-30,y+2],[x,y],[x-4,y-3]],2);rect(x-11,y-1,6,1,light);}
+        else for(let i=0;i<3;i++){
+          const tx=x-i*11,ty=y+(i-1)*10;
+          line([[tx-3,ty-3],[tx+4,ty+4]],2);line([[tx+3,ty-3],[tx-4,ty+4]],2,light);
+        }
+        if(p>.44) burst(target,y,7,22*p);
+        break;
+      }
+      case 'fireball':case 'firecone':case 'cinder': {
+        const isVortex=art.kind==='cinder';
+        const flameX=isVortex?target:x;
+        if(isVortex){arc(px,y,12+13*p,8+4*p,-.3,p*15,p*15+5,3,'#f0a171');arc(flameX,ground-9,13+17*p,5+13*p,.15,-p*6,4.8-p*6,4,'#df7246');}
+        for(let i=0;i<(isVortex?20:13);i++){
+          const f=Math.sin(i*2.88+p*8), spread=art.kind==='firecone'?35:15;
+          const fx=flameX+f*spread, fy=(isVortex?ground-8:y+3)-(i%5)*4-p*(6+i%4*8);
+          rect(fx,fy,2+i%4,3+i%5,i%3?color:'#ed703d');
+        }
+        break;
+      }
+      case 'frost':{
+        const wave=Math.min(target,x+5);
+        for(let i=0;i<9;i++){
+          const spike=7+(i*11)%18;
+          const column=wave-i*6, base=ground-4;
+          line([[column-4,base],[column+2,base-spike],[column+5,base]],3,i%2?'#78cedf':'#d9f5ff');
+          rect(column+2,base-spike-2,2,2,light);
+        }
+        if(p>.49) burst(target,ground-18,17,28*p,'#a8edf8');
+        break;
+      }
+      case 'tempest':{
+        const tx=p>.38?target:px+17;
+        const bolts=[[tx-12,ground-103],[tx+5,ground-80],[tx-5,ground-60],[tx+8,ground-48],[tx,ground-20]];
+        line(bolts,5,'#cab64d');line(bolts,2,'#fff3b6');line([[px+13,y+7],[x,y+4],[target,y+1]],2,color);
+        burst(tx,y,13,23*p);
+        break;
+      }
+    }
+    ctx.restore();
+  }
   function draw(canvas, enemy, t, fx, still, phase){
-    const ctx=canvas.getContext('2d'); const w=canvas.width; const h=canvas.height;
+    const ctx=canvas.getContext('2d'); const w=268,h=138;
+    ctx.setTransform(canvas.width/w,0,0,canvas.height/h,0,0);
     ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,w,h);
     for(const p of particles){
       const x=(p.x+(still?0:Math.floor(t*4)))%w;
@@ -357,7 +535,8 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     for(let i=0;i<21;i++){
       ctx.fillStyle=i%3===0?'#76614675':'#3a3223b0';ctx.fillRect(15+(i*43)%(w-30),ground+(i*7)%13,2+(i*7)%14,1);
     }
-    const px=Math.round(w*.26)+Math.round((fx?.playerMotion||0)*12);
+    const pose=artPose(fx?.art,phase?.reducedMotion);
+    const px=Math.round(w*(phase?.center ? .50 : .26))+(fx?.art?.life>0?pose.x:Math.round((fx?.playerMotion||0)*12));
     const ex=Math.round(w*.73)-Math.round((fx?.enemyMotion||0)*12);
     const bob=still?0:Math.floor(t*4)%3===0?1:0;
     oval(ctx,px,ground,23,3,'#080904b0');
@@ -366,12 +545,19 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       const allyX=px-23+Math.round((fx?.ally||0)*10);
       oval(ctx,allyX,ground+1,17,2,'#0809048d');
       ctx.save();ctx.globalAlpha=fx?.ally>0?1:.86;
-      ctx.drawImage(sprite(ally.form,ally.color,ally.id),allyX-22,ground-41+bob,43,43);ctx.restore();
+      if(!tile(ctx,ally.id,allyX-23,ground-47+bob,48)) ctx.drawImage(sprite(ally.form,ally.color,ally.id),allyX-22,ground-41+bob,43,43);
+      ctx.restore();
     }
     const hero=sprite('hero',phase?.armor?.color||'#849386');
-    ctx.drawImage(hero,px-29,ground-57-bob,59,59);
-    if(phase?.weapon){ctx.save();ctx.translate(px+15,ground-23-bob);ctx.rotate(.64+(fx?.playerMotion||0)*.25);implement(ctx,phase.weapon);ctx.restore();}
-    if(phase?.offhand?.block){
+    const heroSize=phase?.center?94:68;
+    if(!tile(ctx,`hero-${phase?.armor?.id||'cloth'}`,px-heroSize/2,ground-heroSize-bob+pose.y+1,heroSize)) ctx.drawImage(hero,px-29,ground-57-bob+pose.y,59,59);
+    if(phase?.weapon){
+      ctx.save();ctx.translate(px+14,ground-27-bob+pose.y);ctx.rotate(.64+pose.turn+(fx?.playerMotion||0)*.25);
+      const size=['dagger','seal','flame'].includes(phase.weapon.shape)?19:phase.weapon.shape==='greatblade'||phase.weapon.shape==='spear'?39:33;
+      if(!tile(ctx,`item-${phase.weapon.id}`,-size/2,-size*.78,size)) implement(ctx,phase.weapon);
+      ctx.restore();
+    }
+    if(phase?.offhand?.block&&!tile(ctx,`item-${phase.offhand.id}`,px-17,ground-49+pose.y,phase.offhand.id==='tower'?31:23)){
       const width=phase.offhand.id==='tower'?13:phase.offhand.id==='kite'?10:7;
       ctx.fillStyle='#303a39';ctx.fillRect(px-10,ground-31,width,width+3);
       ctx.fillStyle='#758481';ctx.fillRect(px-9,ground-30,width-2,3);
@@ -379,15 +565,19 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     }
     if(fx?.allyShield>0) oval(ctx,px,ground-29,23,27,'#b8d0ad27');
     if(enemy){
-      const size=enemy.boss?89:67;
+      const size=enemy.boss?111:74;
       oval(ctx,ex,ground,size/3,4,'#080904c0');
       if(fx?.ward){oval(ctx,ex,ground-29,27,30,'#d7a56432');}
       if(fx?.tell){oval(ctx,ex,ground,Math.floor(t*12)%4+25,5,'#c85d4477');}
-      ctx.save();ctx.translate(ex,0);ctx.scale(-1,1);
-      ctx.globalAlpha=fx?.hit?.side==='enemy'&&fx.hit.life>.48?.63:1;
-      ctx.drawImage(sprite(enemy.form,enemy.color,enemy.id),-size/2,ground-size+Math.round(size*.07)+bob,size,size);
+      ctx.save();ctx.translate(ex,ground);ctx.scale(-1,1);
+      if(!phase?.reducedMotion) ctx.rotate(fx?.defeated?-.10:fx?.tell?.03:-(fx?.enemyMotion||0)*.07);
+      ctx.globalAlpha=fx?.defeated?Math.max(.11,(fx.art?.life||0)/(fx.art?.duration||1)):fx?.hit?.side==='enemy'&&fx.hit.life>.48?.63:1;
+      const fall=fx?.defeated?Math.round(11*(1-ctx.globalAlpha)):0;
+      if(!tile(ctx,enemy.id||`mob-${enemy.form}`,-size/2,-size+bob+fall,size)) ctx.drawImage(sprite(enemy.form,enemy.color,enemy.id),-size/2,-size+Math.round(size*.07)+bob+fall,size,size);
       ctx.restore();
+      if(fx?.chill) oval(ctx,ex,ground,26,4,'#77cde88a');
     }
+    drawArt(ctx,fx?.art,Math.round(w*.26),ex,ground);
     if(fx?.cast?.life>0){
       const {kind,color,life}=fx.cast;
       const progress=1-life/.39;
@@ -422,14 +612,25 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   }
   function crest(canvas, weapon){
     const ctx=canvas.getContext('2d');const {width:w,height:h}=canvas;
+    ctx.resetTransform();
     ctx.clearRect(0,0,w,h);ctx.imageSmoothingEnabled=false;
     ctx.fillStyle='#282119';ctx.fillRect(1,1,w-2,h-2);
     ctx.strokeStyle='#81653f';ctx.strokeRect(3.5,3.5,w-7,h-7);
-    ctx.translate(w/2,h/2);ctx.rotate(Math.PI/4);
-    implement(ctx,weapon);
+    ctx.translate(w/2,h/2);ctx.rotate(Math.PI/6);
+    const size=Math.min(w,h)*.73;
+    if(!tile(ctx,`item-${weapon.id}`,-size/2,-size/2,size)) implement(ctx,weapon);
     ctx.resetTransform();
   }
-  return {draw,crest,portrait:(form,color,profile)=>sprite(form,color,profile).toDataURL()};
+  function portrait(form,color,profile,size=72){
+    const canvas=document.createElement('canvas');canvas.width=size;canvas.height=size;
+    const ctx=canvas.getContext('2d');ctx.imageSmoothingEnabled=false;
+    if(!tile(ctx,profile,0,0,size)) ctx.drawImage(sprite(form,color,profile),0,0,size,size);
+    return canvas.toDataURL('image/webp',.9);
+  }
+  function preview(canvas,weapon,armor,offhand){
+    draw(canvas,null,0,{},true,{weapon,armor,offhand,mote:'#b18c5f',center:true});
+  }
+  return {draw,crest,portrait,preview,ready};
 })();
 
   const Core = (() => {
@@ -437,6 +638,11 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   const GRADES=['普通','精制','稀有','史诗','传说'];
   const LIMITS=[4,7,11,16];
   const {weapons:WEAPONS,armor:ARMOR,offhands:OFFHANDS}=Arsenal;
+  const ART_ANIMATION={blade:'thrust',dagger:'jab',curved:'paired',katana:'draw',hammer:'slam',greatblade:'overhead',axe:'shieldbreak',mace:'brace',shortspear:'poke',longspear:'lunge',halberd:'spin',longbow:'arrow',staff:'parry',seal:'sanctity',pyre:'fireball',channelstaff:'beam',frostgreat:'frost',bloodkatana:'blood',thunderspear:'tempest',cinderstaff:'cinder'};
+  const TOOL_ANIMATION={quick:'shuriken',stagger:'hatchet',fire:'firecone'};
+  const HUMANOID_FORMS=new Set(['knight','wraith','sage','brute','sect']);
+  const HUMANOID_GIANTS=new Set(['b11','d04']);
+  const isHumanoid=enemy=>Boolean(enemy&&(HUMANOID_FORMS.has(enemy.form)||HUMANOID_GIANTS.has(enemy.id)));
   const HEAT=[
     {id:'vigor',name:'敌军强健',max:3,score:1,desc:'敌人生命上限每级 +15%。'},
     {id:'fury',name:'敌军猛攻',max:3,score:1,desc:'敌人伤害每级 +12%。'},
@@ -627,19 +833,32 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     route(run,rng);
     return run;
   }
+  function chooseBoss(pool,run,rng){
+    const unseen=pool.filter(b=>!run.bossUsed.includes(b.id));
+    return {...pick(unseen.length?unseen:pool,rng),boss:true};
+  }
   function roomEnemy(run,kind,rng){
     const floor=run.floor;
-    if(kind==='boss'){
-      const eligible=BOSSES.filter(b=>b.tier===(floor===5?1:2)&&!run.bossUsed.includes(b.id));
-      return {...pick(eligible,rng),boss:true};
-    }
+    if(kind==='boss') return chooseBoss(BOSSES.filter(b=>b.tier===(floor===5?1:2)),run,rng);
     return {...pick(MOBS.filter(b=>b.lo<=floor&&floor<=b.hi),rng),boss:false};
+  }
+  function ensureBossChoices(run,rng=Math.random){
+    if(run.floor!==5||run.stage!=='route'||run.options.length!==1) return;
+    const [entry]=run.options;
+    if(entry.kind!=='boss'||!entry.enemy) return;
+    const existingHumanoid=isHumanoid(entry.enemy);
+    const otherBosses=BOSSES.filter(b=>b.tier===1&&b.id!==entry.enemy.id);
+    const oppositeForm=otherBosses.filter(b=>isHumanoid(b)!==existingHumanoid);
+    if(!otherBosses.length) return;
+    const additional={kind:'boss',enemy:chooseBoss(oppositeForm.length?oppositeForm:otherBosses,run,rng)};
+    run.options=existingHumanoid?[entry,additional]:[additional,entry];
   }
   function route(run,rng){
     run.stage='route';run.battle=null;run.room=null;
     const floor=run.floor;
     const kinds=floor===5||floor===10?['boss']:floor===1?['fight','event']:floor===3||floor===7?['fight',pick(['rest','shop'],rng)]:['fight',pick(['elite','rest','event','shop'],rng)];
     run.options=kinds.map(kind=>({kind,enemy:['fight','elite','boss'].includes(kind)?roomEnemy(run,kind,rng):null}));
+    ensureBossChoices(run,rng);
   }
   function boons(run,id){return run.boons[id]||0;}
   function dodge(run){
@@ -741,14 +960,15 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const b=run.battle, item=weapon(run.weapon), kind=action.kind;
     b.fx.playerMotion=1;b.prayerArt=false;
     const opening=(kind==='stance'||kind==='pierce')&&(b.wind>0||b.ward>0);
-    const stopped=kind==='stagger'&&interrupt(b);
+    const stopped=(kind==='stagger'||kind==='tempest')&&interrupt(b);
     const toolStat=kind==='quick'?'dex':kind==='stagger'?'str':'fai';
     const base=action.tool?14+(run.stats[toolStat]-10)*1.25+run.floor*.7:damage(run);
     const value=base*action.power*(opening?1.19:1)*(1+boons(run,'spark')*.25);
-    const pierce=kind==='pierce'||kind==='stagger'||kind==='channel'||kind==='sacred'||opening;
-    const color=kind==='fire'?'#ef9863':kind==='channel'?'#a9c6ff':kind==='bleed'?'#ef9a89':'#ffd28d';
-    const visual=kind==='stagger'?'hammer':kind==='guard'?'staff':kind==='sacred'?'bolt':kind==='fire'||kind==='channel'||action.tool||item.shape==='bow'?'dart':'blade';
-    visualCast(b,visual,color);
+    const pierce=kind==='pierce'||kind==='stagger'||kind==='channel'||kind==='sacred'||kind==='tempest'||opening;
+    const color=item.somber&&!action.tool?item.color:kind==='fire'?'#ef9863':kind==='channel'?'#a9c6ff':kind==='bleed'?'#ef9a89':'#ffd28d';
+    const animation=action.tool?TOOL_ANIMATION[kind]:ART_ANIMATION[item.id];
+    const duration=item.somber&&!action.tool?.88:kind==='quick'?.40:kind==='stagger'||kind==='sweep'?.65:.56;
+    b.fx.art={kind:animation,color,life:duration,duration};
     const damageDone=hurtEnemy(run,value,pierce,color);
     let effect=stopped?'，打断蓄势':opening?'，抓住破绽':'';
     switch(kind){
@@ -764,6 +984,14 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
         const healed=heal(run,7+(run.stats.fai-10)*.85);
         effect=`，恢复 ${healed} 生命`;break;
       }
+      case 'frost':b.chill=3.6;effect='，减慢敌人出手';break;
+      case 'blood':{
+        const bleed=addBleed(run,2);
+        b.repeatArt={clock:.24,damage:value*.49,bleed:2,color};
+        effect=bleed?`，出血追加 ${bleed} 伤害`:'，追加第二道血弧';break;
+      }
+      case 'tempest':if(!stopped) effect='，雷击穿盾';break;
+      case 'cinder':b.enemyFire={clock:4,dps:5+(run.stats.int+run.stats.fai-20)*.5};effect='，造成持续灼烧';break;
     }
     b.log=`${action.name}造成 ${damageDone} 伤害${effect}。`;
   }
@@ -835,16 +1063,19 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   }
   function tick(run,dt,rng=Math.random){
     const b=run.battle, e=run.room.enemy, p=PATTERNS[e.pattern];
-    if(b.hp<=0) return 'win';
+    b.t+=dt;
+    b.fx.playerMotion=Math.max(0,b.fx.playerMotion-dt*4);b.fx.enemyMotion=Math.max(0,b.fx.enemyMotion-dt*3.5);
+    for(const key of ['hit','cast','art']) if(b.fx[key]?.life>0) b.fx[key].life-=dt;
+    if(b.fx.ally>0) b.fx.ally-=dt;
+    const victory=b.fx.art?.life>0?null:'win';
+    if(b.hp<=0) return victory;
     if(run.hp<=0) return 'loss';
-    b.t+=dt;run.fp=Math.min(run.maxFP,run.fp+dt*(1.55+boons(run,'current')*.8)*(1-.3*heatRank(run,'drain')));
+    run.fp=Math.min(run.maxFP,run.fp+dt*(1.55+boons(run,'current')*.8)*(1-.3*heatRank(run,'drain')));
     for(const skill of SKILLS) b.cool[skill.id]=Math.max(0,b.cool[skill.id]-dt);
     for(const key of ['ward','prayerGuard']) b[key]=Math.max(0,b[key]-dt);
     if(b.burn>0){run.hp=Math.max(0,run.hp-Math.min(dt,b.burn)*1.65*(1-armorFor(run).arcane));b.burn-=dt;}
-    b.fx.playerMotion=Math.max(0,b.fx.playerMotion-dt*4);b.fx.enemyMotion=Math.max(0,b.fx.enemyMotion-dt*3.5);
-    if(b.fx.hit) b.fx.hit.life-=dt;
-    if(b.fx.cast) b.fx.cast.life-=dt;
-    if(b.fx.ally>0) b.fx.ally-=dt;
+    const enemyTime=b.chill>0?dt/1.21:dt;
+    if(b.chill>0) b.chill-=dt;
     if(b.enemyFire?.clock>0){const seconds=Math.min(dt,b.enemyFire.clock);b.hp=Math.max(0,b.hp-b.enemyFire.dps*seconds);b.enemyFire.clock-=seconds;}
     if(b.follow?.left>0){
       b.follow.clock-=dt;
@@ -852,33 +1083,37 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     }
     if(b.repeatArt){
       b.repeatArt.clock-=dt;
-      if(b.repeatArt.clock<=0){hurtEnemy(run,b.repeatArt.damage,false,'#ffd28d');visualCast(b,'blade','#ffd28d');b.repeatArt=null;}
+      if(b.repeatArt.clock<=0){
+        hurtEnemy(run,b.repeatArt.damage,false,b.repeatArt.color||'#ffd28d');
+        if(b.repeatArt.bleed) addBleed(run,b.repeatArt.bleed);
+        b.repeatArt=null;
+      }
     }
-    if(b.hp<=0) return 'win';
+    if(b.hp<=0) return victory;
     if(e.boss&&b.phase===1&&b.hp<=b.maxHP*.46){b.phase=2;b.log='首领进入第二阶段，出手变快。';b.nextEnemy=Math.min(.63,b.nextEnemy);}
     if(run.hp<=0) return 'loss';
     followAlly(run,dt);
-    if(b.hp<=0) return 'win';
+    if(b.hp<=0) return victory;
     b.nextAuto-=dt;
     if(b.nextAuto<=0){
       const item=weapon(run.weapon);
       b.nextAuto=item.interval;b.swingCount++;b.fx.playerMotion=.64;
       hurtEnemy(run,damage(run)*(.94+rng()*.12),false,'#e9d4b0');
-      if(item.kind==='bleed'){const bleed=addBleed(run,1);if(bleed) b.log=`敌人出血，追加 ${bleed} 伤害。`;}
+      if(item.kind==='bleed'||item.kind==='blood'){const bleed=addBleed(run,1);if(bleed) b.log=`敌人出血，追加 ${bleed} 伤害。`;}
       if(boons(run,'siphon')&&b.swingCount%3===0) run.fp=Math.min(run.maxFP,run.fp+3);
     }
-    if(b.hp<=0) return 'win';
+    if(b.hp<=0) return victory;
     const tempo=enemyTempo(run);
-    if(b.flurry>0){b.flurryClock-=dt;if(b.flurryClock<=0){b.flurry--;b.flurryClock=.17*tempo;enemyHit(run,e.pattern,b.phase===2?1.15:1,rng);}}
+    if(b.flurry>0){b.flurryClock-=enemyTime;if(b.flurryClock<=0){b.flurry--;b.flurryClock=.17*tempo;enemyHit(run,e.pattern,b.phase===2?1.15:1,rng);}}
     if(b.wind>0){
-      b.wind-=dt;
+      b.wind-=enemyTime;
       if(b.wind<=0){
         enemyHit(run,e.pattern,b.phase===2?1.15:1,rng);
         if(e.pattern==='flurry'){b.flurry=b.phase===2?2:1;b.flurryClock=.17*tempo;}
         b.nextEnemy=p.interval*tempo*(b.phase===2?.61:1);
       }
     }else{
-      b.nextEnemy-=dt;
+      b.nextEnemy-=enemyTime;
       if(b.nextEnemy<=0){b.wind=p.wind*tempo*(b.phase===2?.78:1);if(e.pattern==='ward') b.ward=2.1;}
     }
     return run.hp<=0?'loss':null;
@@ -908,7 +1143,172 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     for(const charm of CHARMS) if(charm.floor<=save.best&&!save.charms.includes(charm.id)) save.charms.push(charm.id);
     return true;
   }
-  return {ATTR,GRADES,WEAPONS,ARMOR,OFFHANDS,HEAT,HEAT_MAX,FOLLOWERS,FOLLOWER_MAX,SKILLS,CASTING,CHARMS,PATTERNS,BOONS,ROOMS,clamp,weapon,armor,offhand,armorFor,offhandFor,equipmentLoad,weaponKit,normalizeHeat,heatScore,changeHeat,recovery,heal,follower,followerLevels,followerInfo,trainFollower,supportInfo,initial,startingStats,canEquip,allocated,forgeInfo,hammer,newRun,enter,dodge,damage,cost,move,normalizeSpells,applyBoon,cast,tick,floorWin,nextFloor,finish};
+  return {ATTR,GRADES,WEAPONS,ARMOR,OFFHANDS,HEAT,HEAT_MAX,FOLLOWERS,FOLLOWER_MAX,SKILLS,CASTING,CHARMS,PATTERNS,BOONS,ROOMS,clamp,weapon,armor,offhand,armorFor,offhandFor,equipmentLoad,weaponKit,normalizeHeat,heatScore,changeHeat,recovery,heal,follower,followerLevels,followerInfo,trainFollower,supportInfo,initial,startingStats,canEquip,allocated,forgeInfo,hammer,newRun,ensureBossChoices,isHumanoid,enter,dodge,damage,cost,move,normalizeSpells,applyBoon,cast,tick,floorWin,nextFloor,finish};
+})();
+
+  const MUSIC_TRACKS = [{"id": "rest", "title": "Dark Times", "artist": "Kevin MacLeod", "file": "music/rest.mp3", "source": "https://www.incompetech.com/music/royalty-free/index.html?isrc=USUAN1100747", "license": "CC BY 4.0", "licenseURL": "https://creativecommons.org/licenses/by/4.0/"}, {"id": "battle", "title": "Unholy Knight", "artist": "Kevin MacLeod", "file": "music/battle.mp3", "source": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1700052", "license": "CC BY 4.0", "licenseURL": "https://creativecommons.org/licenses/by/4.0/"}, {"id": "boss", "title": "The Summoning", "artist": "Scott Buckley", "file": "music/boss.mp3", "source": "https://www.scottbuckley.com.au/library/the-summoning/", "license": "CC BY 4.0", "licenseURL": "https://creativecommons.org/licenses/by/4.0/"}];
+  const Music = (()=>{
+  const names={rest:'整备与探索',battle:'普通战斗',boss:'Boss 战'};
+  const tracks=Object.fromEntries(MUSIC_TRACKS.map(track=>[track.id,track]));
+  const optionsKey='embercrown-audio-v1';
+  const player=document.getElementById('bgm-player');
+  const dialog=document.getElementById('sound-dialog');
+  const musicBox=document.getElementById('music-enabled');
+  const effectsBox=document.getElementById('effects-enabled');
+  const volumeControl=document.getElementById('music-volume');
+  const now=document.getElementById('music-now');
+  const notice=document.getElementById('music-notice');
+  const slots={};
+  const local=new Map(), touched=new Set(), positions=new Map();
+  const blocked=new Set();
+  let active='rest', current='', activated=false, nextTime=0, epoch=0;
+  let settings={enabled:true,volume:.40};
+  try{
+    const saved=JSON.parse(localStorage.getItem(optionsKey));
+    if(saved&&typeof saved.enabled==='boolean'&&Number.isFinite(saved.volume)) settings={enabled:saved.enabled,volume:Math.min(1,Math.max(0,saved.volume))};
+  }catch{/* Default audio settings work without browser storage. */}
+  function saveSettings(){try{localStorage.setItem(optionsKey,JSON.stringify(settings));}catch{/* Apply for the current session. */}}
+  function setVolume(){
+    player.volume=settings.volume;
+    const percent=Math.round(settings.volume*100);
+    volumeControl.value=String(percent);
+    document.getElementById('music-value').textContent=`${percent}%`;
+  }
+  function openLibrary(){
+    return new Promise(resolve=>{
+      if(!('indexedDB' in window)){resolve(null);return;}
+      try{
+        const request=indexedDB.open('embercrown-local-music',1);
+        request.onupgradeneeded=()=>request.result.createObjectStore('slots');
+        request.onsuccess=()=>resolve(request.result);
+        request.onerror=()=>resolve(null);
+        request.onblocked=()=>resolve(null);
+      }catch{resolve(null);}
+    });
+  }
+  const library=openLibrary();
+  function storeFile(id,file){
+    return library.then(db=>new Promise(resolve=>{
+      if(!db){resolve(false);return;}
+      try{
+        const transaction=db.transaction('slots','readwrite');
+        transaction.oncomplete=()=>resolve(true);transaction.onerror=()=>resolve(false);transaction.onabort=()=>resolve(false);
+        const storage=transaction.objectStore('slots');
+        if(file) storage.put(file,id);else storage.delete(id);
+      }catch{resolve(false);}
+    }));
+  }
+  function setLocal(id,file){
+    const previous=local.get(id);
+    if(previous){
+      if(current===previous.url){
+        current='';nextTime=0;epoch++;
+        player.pause();player.removeAttribute('src');player.load();
+      }
+      positions.delete(previous.url);blocked.delete(previous.url);
+      URL.revokeObjectURL(previous.url);local.delete(id);
+    }
+    if(file) local.set(id,{title:file.name||'本地曲目',url:URL.createObjectURL(file)});
+    updateSlot(id);
+    if(id===active) sync();
+  }
+  function selected(id){
+    const file=local.get(id);
+    if(file&&!blocked.has(file.url)) return file;
+    const track=tracks[id];
+    return {url:track.file,title:track.title};
+  }
+  function updateSlot(id){
+    const row=slots[id], file=local.get(id);
+    if(!row) return;
+    row.name.textContent=file?.title||tracks[id].title;
+    row.clear.disabled=!file;
+  }
+  function switchTrack(url){
+    if(current===url) return;
+    if(current&&player.currentTime>0) positions.set(current,player.currentTime);
+    player.pause();
+    current=url;nextTime=positions.get(url)||0;epoch++;
+    player.src=url;
+  }
+  function sync(){
+    const track=selected(active);
+    now.textContent=settings.enabled?`${names[active]} · ${track.title}`:'背景配乐已关闭';
+    if(!settings.enabled||!activated||document.hidden){player.pause();return;}
+    if(blocked.has(track.url)) return;
+    switchTrack(track.url);
+    if(!player.paused) return;
+    const attempt=epoch;
+    player.play().catch(error=>{
+      if(attempt!==epoch||error.name==='AbortError'||error.name==='NotAllowedError') return;
+      reportFailure();
+    });
+  }
+  function reportFailure(){
+    if(!current||blocked.has(current)) return;
+    blocked.add(current);
+    if(local.get(active)?.url===current){
+      notice.textContent='无法播放这首本地曲目，已使用默认配乐。可以重新选择 MP3、WAV 或其他浏览器支持的音频。';
+      sync();
+    }else notice.textContent='配乐暂时无法加载。离线游玩时，请将 music 文件夹和网页放在同一目录。';
+  }
+  player.addEventListener('error',()=>{if(player.error) reportFailure();});
+  player.addEventListener('loadedmetadata',()=>{
+    if(nextTime&&Number.isFinite(player.duration)&&nextTime<player.duration){try{player.currentTime=nextTime;}catch{/* Play from the start. */}}
+    nextTime=0;
+  });
+  function activate(){
+    activated=true;sync();
+  }
+  function renderSlots(){
+    for(const track of MUSIC_TRACKS){
+      const {id}=track;
+      const section=document.createElement('div');section.className='sound-track';
+      section.innerHTML=`<div><b>${names[id]}</b><p class="rules" data-track-name></p></div><div class="sound-track-actions"><label class="btn quiet import-track">导入<input type="file" accept="audio/*,.mp3,.wav,.ogg,.m4a,.flac,.opus,.aac" aria-label="导入${names[id]}配乐"></label><button type="button" class="textbtn">还原默认</button></div>`;
+      const fileControl=section.querySelector('input'), clear=section.querySelector('button');
+      slots[id]={name:section.querySelector('[data-track-name]'),clear};
+      fileControl.addEventListener('change',()=>{
+        const file=fileControl.files[0];fileControl.value='';
+        if(!file) return;
+        touched.add(id);notice.textContent='';setLocal(id,file);
+        storeFile(id,file).then(ok=>{if(!ok) notice.textContent='浏览器无法保存这首曲目，本次打开期间仍可以播放。';});
+      });
+      clear.addEventListener('click',()=>{
+        touched.add(id);notice.textContent='';setLocal(id,null);
+        storeFile(id,null).then(ok=>{if(!ok) notice.textContent='浏览器暂时无法保存还原设置。';});
+      });
+      document.getElementById('music-slots').append(section);updateSlot(id);
+      const credit=document.createElement('li');
+      const source=document.createElement('a');source.textContent=track.title;source.href=track.source;
+      const license=document.createElement('a');license.textContent=track.license;license.href=track.licenseURL;
+      for(const link of [source,license]){link.target='_blank';link.rel='noopener noreferrer';}
+      credit.append(source,` — ${track.artist} · `,license);document.getElementById('music-credits').append(credit);
+    }
+  }
+  function init(effects){
+    renderSlots();musicBox.checked=settings.enabled;setVolume();
+    document.addEventListener('pointerup',activate);
+    document.addEventListener('keydown',activate);
+    document.addEventListener('visibilitychange',sync);
+    musicBox.addEventListener('change',()=>{settings.enabled=musicBox.checked;saveSettings();activate();sync();});
+    effectsBox.addEventListener('change',()=>effects.set(effectsBox.checked));
+    volumeControl.addEventListener('input',()=>{settings.volume=Number(volumeControl.value)/100;setVolume();saveSettings();});
+    library.then(db=>{
+      if(!db) return;
+      try{
+        const storage=db.transaction('slots').objectStore('slots');
+        for(const track of MUSIC_TRACKS){
+          const request=storage.get(track.id);
+          request.onsuccess=()=>{if(!touched.has(track.id)&&request.result instanceof Blob) setLocal(track.id,request.result);};
+        }
+      }catch{/* Item import is still available for the current session. */}
+    });
+    return {
+      scene(id){active=id;sync();},
+      open(){effectsBox.checked=effects.get();activate();if(!dialog.open) dialog.showModal();}
+    };
+  }
+  return {init};
 })();
 
   (() => {
@@ -936,6 +1336,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       const stages=['route','combat','rest','shop','event','loot','summary'];
       const run=candidate&&Array.isArray(candidate.options)&&candidate.stats&&candidate.kit&&candidate.boons&&Array.isArray(candidate.bossUsed)&&Array.isArray(candidate.bosses)&&Array.isArray(candidate.offer)&&candidate.floor>=1&&candidate.floor<=10&&stages.includes(candidate.stage)&&(candidate.stage!=='combat'||candidate.battle?.fx&&candidate.room?.enemy)?candidate:null;
       if(run){
+        Core.ensureBossChoices(run);
         run.kit=Core.weaponKit(run.kit);
         run.weapon=Core.weapon(run.weapon).id;
         run.armor=Core.armorFor(run).id;
@@ -949,12 +1350,15 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     }catch{return defaults;}
   }
   let save=readSave();
-  let tab='tower', forgeWeapon=save.chosen, bookGroup='all', onlyDefeated=false, forgeResult=null, allyResult=null;
+  let tab='tower', forgeWeapon=save.chosen, bookGroup='all', onlyDefeated=false, onlyHumanoid=false, forgeResult=null, allyResult=null;
   let paused=save.run?.stage==='combat', retreatConfirm=false, lastFrame=0, lastPaint=0, lastSave=0;
   let audioContext=null;
   const bookIcons=new Map();
+  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const bgm=Music.init({get:()=>save.sound,set:enabled=>{save.sound=enabled;persist();if(enabled) chime('start');}});
   const gold=n=>n.toLocaleString('zh-CN');
-  const regions=[{through:2,id:'keep',name:'灰钟外垒',mote:'#d8995c'},{through:5,id:'well',name:'沉星地宫',mote:'#7abfce'},{through:8,id:'moor',name:'赤窑荒原',mote:'#da6d4a'},{through:10,id:'choir',name:'鎏金圣堂',mote:'#e4b97b'}];
+  const regions=[{through:2,id:'keep',name:'风暴关隘',mote:'#d8995c'},{through:5,id:'well',name:'幽蓝地下河',mote:'#7abfce'},{through:8,id:'moor',name:'猩红荒原',mote:'#da6d4a'},{through:10,id:'choir',name:'王城圣堂',mote:'#e4b97b'}];
+  const floors=['外城门','风暴城墙','沉井入口','地下墓穴','星光遗城','赤土荒径','枯木教区','灰烬要塞','王城大道','旧王座'];
   const region=floor=>regions.find(zone=>floor<=zone.through)||regions[0];
   function persist(){
     try{localStorage.setItem(SAVE_KEY,JSON.stringify(save));$('#save-note').textContent='';}
@@ -984,7 +1388,6 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   }
   function header(){
     $('#bank').textContent=gold(save.gold);
-    const audio=$('#audio');audio.setAttribute('aria-pressed',String(save.sound));audio.setAttribute('aria-label',save.sound?'关闭音效':'开启音效');audio.textContent=save.sound?'♪':'♫';
     for(const button of document.querySelectorAll('.tabs button')){
       if(button.dataset.key===tab) button.setAttribute('aria-current','page');
       else button.removeAttribute('aria-current');
@@ -1008,7 +1411,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const load=Core.equipmentLoad(run);
     const names={light:'轻负重',medium:'中负重',heavy:'重负重',over:'超负重'};
     const {stats}=run;
-    return `<details class="panel loadout" data-section="gear"><summary><b>防具与副手</b> <span class="small ${load.type==='over'?'bad':'muted'}">${names[load.type]} · 闪避 ${Math.round(Core.dodge(run)*100)}%</span></summary><div class="stack"><p class="rules">装备重量 ${load.used} / ${load.max.toFixed(1)}。轻负重提高闪避，重负重降低闪避。</p>${['armor','offhand'].map(slot=>{
+    return `<details class="panel loadout" data-section="gear"><summary><b>防具与副手</b> <span class="small ${load.type==='over'?'bad':'muted'}">${names[load.type]} · 闪避 ${Math.round(Core.dodge(run)*100)}%</span></summary><div class="stack"><div class="gear-look"><canvas id="armor-preview" width="536" height="276" aria-hidden="true"></canvas><p class="rules">${Core.armorFor(run).name} · ${Core.weapon(run.weapon).name}<br>装备重量 ${load.used} / ${load.max.toFixed(1)}。轻负重提高闪避，重负重降低闪避。</p></div>${['armor','offhand'].map(slot=>{
       const isArmor=slot==='armor', options=isArmor?Core.ARMOR:Core.OFFHANDS;
       const active=isArmor?Core.armorFor(run):Core.offhandFor(run);
       const effect=isArmor?`物理减伤 ${Math.round(active.defense*100)}% · 术法减伤 ${Math.round(active.arcane*100)}%`:active.block?`格挡率 ${Math.round(active.block*100)}% · 格挡减伤 ${Math.round(active.cut*100)}%`:'';
@@ -1050,7 +1453,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const resultText=forgeResult?`${forgeResult.success?`锻造成功 · 强化 +${forgeResult.after}`:forgeResult.before===0?'锻造失败 · 已达 +0 下限':`锻造失败 · 强化 +${forgeResult.before} 变为 +${forgeResult.after}`}${forgeResult.refund?` · 返还 ${forgeResult.refund} 金币`:''}${forgeResult.promoted?` · 升品至${Core.GRADES[item.grade]}`:''}`:'每锤计入升品。失败扣本次金币，强化下降一级，最低 +0。';
     return `<div class="screen-title"><h1>武器强化</h1><p class="muted">使用金币强化武器。品质随锻造次数上升。</p></div><div class="pad stack">
       ${weapons(forgeWeapon,'forge')}
-      <div class="panel forge-title"><canvas id="crest" width="48" height="48" aria-hidden="true"></canvas><div><span class="pill">${Core.GRADES[item.grade]}</span><h2>${w.name} +${item.level}</h2><p class="small muted">${requirements(w)}　·　重量 ${w.weight}</p><p class="rules">基础攻击 ${w.base} · ${w.art} · ${w.cost} FP</p></div></div>
+      <div class="panel forge-title"><canvas id="crest" width="48" height="48" aria-hidden="true"></canvas><div><span class="pill">${Core.GRADES[item.grade]}${w.somber?' · 失色武器':''}</span><h2>${w.name} +${item.level}</h2><p class="small muted">${requirements(w)}　·　重量 ${w.weight}</p><p class="rules">基础攻击 ${w.base} · ${w.art} · ${w.cost} FP</p></div></div>
       <div class="stats-grid"><div class="stat"><b>${data.chance}%</b><span>锻造成功率</span></div><div class="stat"><b>${data.full?'封顶':data.cost}</b><span>本次金币</span></div><div class="stat"><b>${data.need?`${item.progress} / ${data.need}`:'已满'}</b><span>升品进度</span></div></div>
       <div class="gradebar" aria-label="升品进度" role="progressbar" aria-valuenow="${data.need?item.progress:1}" aria-valuemax="${data.need||1}"><span style="width:${data.need?100*item.progress/data.need:100}%"></span></div>
       <div class="two"><button type="button" class="btn primary" data-action="hammer" ${data.full||save.gold<data.cost?'disabled':''}>落锤</button><button type="button" class="btn" data-action="forge-up" ${save.forge===8||save.gold<upgrade?'disabled':''}>${save.forge===8?'工坊已满级':`升级工坊 · ${upgrade}`}</button></div>
@@ -1062,6 +1465,20 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   function portrait(enemy){
     if(!bookIcons.has(enemy.id)) bookIcons.set(enemy.id,Art.portrait(enemy.form,enemy.color,enemy.id));
     return bookIcons.get(enemy.id);
+  }
+  function bossPreview(id){
+    const foe=BOSSES.find(entry=>entry.id===id);
+    if(!foe) return;
+    const dialog=$('#boss-dialog'), picture=$('#boss-display-image'), reference=$('#boss-reference-link');
+    dialog.dataset.enemy=id;
+    $('#boss-display-name').textContent=foe.name;
+    picture.src=Art.portrait(foe.form,foe.color,foe.id,144);
+    picture.alt=`${foe.name}的全身立绘`;
+    $('#boss-display-role').textContent=`第 ${foe.tier===1?5:10} 层 · ${Core.isHumanoid(foe)?'人形首领':'异形首领'}`;
+    $('#boss-display-trait').textContent=foe.trait;
+    reference.textContent=BOSS_REFERENCES[id]||'查看战斗参照';
+    reference.href=foe.group==='dlc'?'https://tarnishedforge.com/bosses/dlc':'https://www.gamesradar.com/elden-ring-main-bosses-required/';
+    if(!dialog.open) dialog.showModal();
   }
   function allies(){
     const tier=['旅途同伴','关键盟友','传奇人物'];
@@ -1077,16 +1494,22 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
       }).join('')}</div>`;
   }
   function book(){
-    const entries=BOSSES.filter(e=>(bookGroup==='all'||e.group===bookGroup)&&(!onlyDefeated||save.defeated.includes(e.id)));
+    const entries=BOSSES.filter(e=>(bookGroup==='all'||e.group===bookGroup)&&(!onlyDefeated||save.defeated.includes(e.id))&&(!onlyHumanoid||Core.isHumanoid(e)));
     const groups=[['all','全部'],['base','本体主线参照'],['dlc','DLC 参照']];
+    const rows=entries.map(e=>{
+      const defeated=save.defeated.includes(e.id);
+      const status=defeated?'已击败':save.seen.includes(e.id)?'已遭遇':`第 ${e.tier===1?5:10} 层`;
+      return `<button type="button" class="bookrow book-preview" data-action="boss-preview" data-key="${e.id}" aria-haspopup="dialog"><img alt="" width="40" height="40" src="${portrait(e)}"><span class="book-caption"><b>${e.name}</b><span class="book-trait">${e.trait}</span></span><span class="small ${defeated?'good':'muted'}">${status}</span></button>`;
+    }).join('');
     return `<div class="screen-title"><h1>首领图鉴</h1><p class="muted">已击败 ${save.defeated.length} / ${BOSSES.length} 位首领。</p></div><div class="pad stack"><div class="flexline">
       ${groups.map(([id,label])=>`<button type="button" class="btn quiet${bookGroup===id?' selected':''}" data-action="book-group" data-key="${id}" aria-pressed="${bookGroup===id}">${label}</button>`).join('')}
-      <button type="button" class="btn quiet${onlyDefeated?' selected':''}" data-action="book-filter" aria-pressed="${onlyDefeated}">已击败</button></div>
-      <div class="booklist">${entries.length?entries.map(e=>`<article class="bookrow"><img alt="" width="40" height="40" src="${portrait(e)}"><div><b>${e.name}</b><p>${e.trait}</p></div><span class="small ${save.defeated.includes(e.id)?'good':'muted'}">${save.defeated.includes(e.id)?'已击败':save.seen.includes(e.id)?'已遭遇':`第 ${e.tier===1?5:10} 层`}</span></article>`).join(''):'<p class="panel muted">击败首领后，图鉴会记录你的战绩。</p>'}</div></div>`;
+      <button type="button" class="btn quiet${onlyDefeated?' selected':''}" data-action="book-filter" aria-pressed="${onlyDefeated}">已击败</button>
+      <button type="button" class="btn quiet${onlyHumanoid?' selected':''}" data-action="book-humanoid" aria-pressed="${onlyHumanoid}">人形</button></div>
+      <div class="booklist">${rows||'<p class="panel muted">当前筛选没有首领。</p>'}</div></div>`;
   }
   function runHeader(run){
-    const floorCells=Array.from({length:10},(_,i)=>{const v=i+1;return `<span class="${v===run.floor?'here':v<=run.cleared?'done':''} ${v===5||v===10?'bossfloor':''}">${v}</span>`;}).join('');
-    return `<header class="routeheader"><div class="between"><b>第 ${run.floor} 层 <span class="small muted">/ 10</span></b><span class="small gold"><span class="coin" aria-hidden="true"></span> ${gold(run.gold)} 金币${run.material?` · ${run.material} 魂晶`:''}</span></div><div class="floorline" aria-hidden="true">${floorCells}</div>${Core.heatScore(run.heat)?`<p class="small heat-label">热度 ${Core.heatScore(run.heat)}</p>`:''}</header>`;
+    const floorCells=floors.map((name,i)=>{const v=i+1;return `<span title="${name}" class="${v===run.floor?'here':v<=run.cleared?'done':''} ${v===5||v===10?'bossfloor':''}">${v}</span>`;}).join('');
+    return `<header class="routeheader"><div class="between"><b>第 ${run.floor} 层 <span class="small muted">/ 10</span></b><span class="small gold"><span class="coin" aria-hidden="true"></span> ${gold(run.gold)} 金币${run.material?` · ${run.material} 魂晶`:''}</span></div><div class="floorline" aria-hidden="true">${floorCells}</div><div class="between floor-caption"><span class="small muted">${floors[run.floor-1]}</span>${Core.heatScore(run.heat)?`<span class="small heat-label">热度 ${Core.heatScore(run.heat)}</span>`:''}</div></header>`;
   }
   function retreat(){
     return retreatConfirm?`<div class="panel stack"><p>带走已赚的金币并结束本局？</p><div class="two"><button type="button" class="btn warn" data-action="retreat">确认撤离</button><button type="button" class="btn quiet" data-action="retreat-toggle">继续挑战</button></div></div>`:'<button type="button" class="textbtn" data-action="retreat-toggle">撤离结算</button>';
@@ -1095,8 +1518,12 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const zone=region(run.floor);
     const options=run.options.map((o,i)=>{
       const data=Core.ROOMS[o.kind];
+      const boss=o.kind==='boss';
+      const humanoid=boss&&Core.isHumanoid(o.enemy);
+      const icon=boss?(humanoid?'♟':'◇'):data.icon;
+      const title=boss?(humanoid?'人形首领':'异形首领'):data.title;
       const desc=o.enemy?o.enemy.name:o.kind==='rest'?`恢复 ${Core.recovery(run,Math.ceil(run.maxHP*.42))} 生命`:o.kind==='shop'?'用本局金币换奖励':'捡金币，或用生命换取更多';
-      return `<button type="button" class="choice route-card ${o.kind==='boss'?'boss-choice':''}" data-action="enter" data-key="${i}"><span class="glyph">${data.icon}　${data.title}</span><b>${desc}</b></button>`;
+      return `<button type="button" class="choice route-card ${boss?'boss-choice':''}" data-action="enter" data-key="${i}"><span class="glyph"><span aria-hidden="true">${icon}　</span>${title}</span><b>${desc}</b></button>`;
     }).join('');
     const stats=Object.entries(Core.ATTR).map(([k,v])=>`${v} ${run.stats[k]}`).join(' · ');
     const effects=Core.BOONS.filter(b=>run.boons[b.id]).map(b=>`<span class="pill">${b.name}${run.boons[b.id]>1?` ×${run.boons[b.id]}`:''}</span>`).join(' ');
@@ -1110,7 +1537,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
   function combat(run){
     const e=run.room.enemy;
     return `${runHeader(run)}<div class="fight-hud">${meters('red','生命')}${meters('bluebar','专注')}${meters('enemy','敌人')}</div>
-      <div class="scene" data-zone="${region(run.floor).id}"><canvas id="fight-art" width="268" height="138" aria-hidden="true"></canvas><div class="enemy-head between"><b>${e.name}</b><output id="enemy-phase"></output></div><div class="battle-status" id="battle-status"></div>
+      <div class="scene" data-zone="${region(run.floor).id}"><canvas id="fight-art" width="536" height="276" aria-hidden="true"></canvas><div class="enemy-head between"><b>${e.name}</b><output id="enemy-phase"></output></div><div class="battle-status" id="battle-status"></div>
       <div class="pause-card" id="pause-card" ${paused?'':'hidden'}><div class="panel"><h2>战斗已暂停</h2><button type="button" class="btn primary" data-action="pause">继续战斗</button></div></div></div>
       <div class="fight-keys"><div class="skills">${Core.SKILLS.map((s,i)=>`<button type="button" class="skill" id="skill-${s.id}" data-action="cast" data-key="${s.id}"><strong>${Core.move(run,s).tool?'忍具':s.label}</strong><small>${Core.move(run,s).name}</small><small id="cost-${s.id}">${Core.cost(run,s)} FP · ${i+1} 键</small></button>`).join('')}</div></div>
       <div class="between log"><p id="battle-log"></p><button type="button" class="textbtn" data-action="pause" id="pause-toggle">${paused?'继续':'暂停'}</button></div>`;
@@ -1142,9 +1569,15 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const openSections=new Set([...view.querySelectorAll('.loadout[open]')].map(details=>details.dataset.section));
     header();
     const run=save.run;
+    bgm.scene(tab==='tower'&&run?.stage==='combat'?(run.room.enemy.boss?'boss':'battle'):'rest');
     view.innerHTML=tab==='forge'?forge():tab==='book'?book():tab==='allies'?allies():!run?home():run.stage==='route'?route(run):run.stage==='combat'?combat(run):run.stage==='summary'?summary(run):chamber(run);
     for(const details of view.querySelectorAll('.loadout')) details.open=openSections.has(details.dataset.section);
     const crest=$('#crest');if(crest) Art.crest(crest,Core.weapon(forgeWeapon));
+    const preview=$('#armor-preview');
+    if(preview){
+      const build=run||{stats:Core.startingStats(save),weapon:save.chosen,armor:save.armor,offhand:save.offhand};
+      Art.preview(preview,Core.weapon(build.weapon),Core.armorFor(build),Core.offhandFor(build));
+    }
     if(tab==='tower'&&run?.stage==='combat') drawCombat();
     if(focus?.[0]){
       const button=[...view.querySelectorAll('button')].find(el=>el.dataset.action===focus[0]&&el.dataset.key===focus[1]);
@@ -1161,17 +1594,17 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const run=save.run, b=run?.battle, canvas=$('#fight-art');
     if(!b||!canvas) return;
     const enemy=run.room.enemy, pattern=Core.PATTERNS[enemy.pattern];
-    Art.draw(canvas,enemy,b.t,{...b.fx,ward:b.ward>0,tell:b.wind>0,allyShield:b.allyShield},paused,{weapon:Core.weapon(run.weapon),armor:Core.armorFor(run),offhand:Core.offhandFor(run),ally:Core.follower(run.companion?.id),mote:region(run.floor).mote});
+    Art.draw(canvas,enemy,b.t,{...b.fx,ward:b.ward>0,tell:b.wind>0,allyShield:b.allyShield,defeated:b.hp<=0,chill:b.chill>0},paused,{weapon:Core.weapon(run.weapon),armor:Core.armorFor(run),offhand:Core.offhandFor(run),ally:Core.follower(run.companion?.id),mote:region(run.floor).mote,reducedMotion:reducedMotion.matches});
     meter('red',run.hp,run.maxHP);meter('bluebar',run.fp,run.maxFP);meter('enemy',b.hp,b.maxHP);
     setText($('#enemy-phase'),enemy.boss?`第 ${b.phase} 阶段`:Core.ROOMS[run.room.kind].title);
     const ally=Core.follower(run.companion?.id);
-    setText($('#battle-status'),b.wind>0?`蓄势 · ${pattern.label}`:b.burn>0?'余焰灼烧':b.allyShield>0?`随从护盾 ${b.allyShield}`:b.prayerGuard>0?'防御架势':ally?`随从 · ${ally.name}`:'');
+    setText($('#battle-status'),b.hp<=0?'敌人已击败':b.wind>0?`蓄势 · ${pattern.label}`:b.burn>0?'余焰灼烧':b.chill>0?'寒霜减缓敌人':b.allyShield>0?`随从护盾 ${b.allyShield}`:b.prayerGuard>0?'防御架势':ally?`随从 · ${ally.name}`:'');
     setText($('#battle-log'),b.log);
     $('#pause-card').hidden=!paused;setText($('#pause-toggle'),paused?'继续':'暂停');
     for(const [i,s] of Core.SKILLS.entries()){
       const cost=Core.cost(run,s), cd=b.cool[s.id];
       const el=$(`#skill-${s.id}`);
-      el.disabled=paused||cd>0||run.fp<cost;
+      el.disabled=paused||b.hp<=0||cd>0||run.fp<cost;
       setText($(`#cost-${s.id}`),cd>0?`${cost} FP · ${cd.toFixed(1)} 秒`:`${cost} FP · ${i+1} 键`);
     }
   }
@@ -1192,7 +1625,6 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const run=save.run;
     if(tab!=='tower'||paused||run?.stage!=='combat'||!Core.cast(run,key)) return;
     chime(key);
-    if(run.battle.hp<=0){enemyDefeated();return;}
     drawCombat();persist();
   }
   function walk(){Core.nextFloor(save.run);retreatConfirm=false;}
@@ -1206,9 +1638,13 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     const run=save.run;
     switch(action){
       case 'tab':changeTab(key);return;
-      case 'sound':save.sound=!save.sound;chime('start');persist();header();return;
+      case 'boss-preview':bossPreview(key);return;
+      case 'audio-settings':
+        if(tab==='tower'&&run?.stage==='combat'&&!paused){paused=true;drawCombat();persist();}
+        bgm.open();return;
       case 'book-group':bookGroup=key;render();return;
       case 'book-filter':onlyDefeated=!onlyDefeated;render();return;
+      case 'book-humanoid':onlyHumanoid=!onlyHumanoid;render();return;
       case 'stat-plus':if(Core.allocated(save)<4) save.draft[key]++;break;
       case 'stat-minus':if(save.draft[key]>0) save.draft[key]--;break;
       case 'heat-more':if(!Core.changeHeat(save,key,1)) return;break;
@@ -1303,7 +1739,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     document.getElementById(id)?.focus({preventScroll:true});
   });
   document.addEventListener('keydown',event=>{
-    if(event.repeat||event.altKey||event.ctrlKey||event.metaKey||tab!=='tower'||save.run?.stage!=='combat') return;
+    if(event.repeat||event.altKey||event.ctrlKey||event.metaKey||$('#sound-dialog').open||tab!=='tower'||save.run?.stage!=='combat') return;
     const index=['1','2','3'].indexOf(event.key);
     if(index>=0){event.preventDefault();cast(Core.SKILLS[index].id);}
     if(['Escape','p','P'].includes(event.key)){event.preventDefault();takeAction('pause');}
@@ -1328,6 +1764,7 @@ button{font:inherit;color:inherit;border-radius:3px;cursor:pointer;touch-action:
     requestAnimationFrame(animate);
   }
   render();requestAnimationFrame(animate);
+  Art.ready.then(loaded=>{if(loaded){bookIcons.clear();render();const dialog=$('#boss-dialog');if(dialog.open) bossPreview(dialog.dataset.enemy);}});
 })();
 
   </script>
